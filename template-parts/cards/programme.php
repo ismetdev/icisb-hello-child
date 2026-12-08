@@ -10,10 +10,10 @@
 
 defined( 'ABSPATH' ) || exit;
 
-$icisb_child_modes = array_intersect_key( icisb_child_mode_labels(), array_flip( $args['modes'] ) );
+$icisb_child_modes   = array_intersect_key( icisb_child_mode_labels(), array_flip( $args['modes'] ) );
 $icisb_child_session = icisb_child_card_session( $args, isset( $args['show_month'] ) ? $args['show_month'] : '' );
 $icisb_child_venue   = isset( $icisb_child_session['venue'] ) ? $icisb_child_session['venue'] : '';
-$icisb_child_lines = array_filter(
+$icisb_child_lines   = array_filter(
 	array(
 		'calendar' => array( __( 'Date', 'icisb-child' ), icisb_child_session_dates( $icisb_child_session ) ),
 		'clock'    => array( __( 'Duration', 'icisb-child' ), $args['duration'] ),

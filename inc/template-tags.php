@@ -14,10 +14,10 @@ defined( 'ABSPATH' ) || exit;
  */
 function icisb_child_icon( $name ) {
 	$paths = array(
-		'search'  => 'M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14M20 20l-4-4',
-		'menu'    => 'M4 7h16M4 12h16M4 17h16',
-		'close'   => 'M6 6l12 12M18 6L6 18',
-		'chevron' => 'M6 9l6 6 6-6',
+		'search'   => 'M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14M20 20l-4-4',
+		'menu'     => 'M4 7h16M4 12h16M4 17h16',
+		'close'    => 'M6 6l12 12M18 6L6 18',
+		'chevron'  => 'M6 9l6 6 6-6',
 		'calendar' => 'M4 6h16v15H4zM4 10h16M8 3v5M16 3v5',
 		'clock'    => 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7v5l3 2',
 		'monitor'  => 'M3 5h18v11H3zM9 20h6M12 16v4',

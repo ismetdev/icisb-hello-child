@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-$icisb_child_values = array(
+$icisb_child_values     = array(
 	array( 'users', __( 'Academic and Professional Expertise', 'icisb-child' ), __( 'Connecting organisations with relevant academic and industry expertise.', 'icisb-child' ) ),
 	array( 'target', __( 'Industry-Relevant Solutions', 'icisb-child' ), __( 'Addressing practical organisational needs through targeted services.', 'icisb-child' ) ),
 	array( 'cap', __( 'Customised Training Programmes', 'icisb-child' ), __( 'Flexible professional development solutions tailored to business objectives.', 'icisb-child' ) ),
