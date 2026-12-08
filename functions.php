@@ -13,3 +13,4 @@ define( 'ICISB_CHILD_URI', get_stylesheet_directory_uri() );
 
 require_once ICISB_CHILD_DIR . '/inc/setup.php';
 require_once ICISB_CHILD_DIR . '/inc/assets.php';
+require_once ICISB_CHILD_DIR . '/inc/data.php';
