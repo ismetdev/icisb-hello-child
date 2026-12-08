@@ -15,5 +15,7 @@ node_modules/
 .mcp.json
 .claude/settings.local.json
 
-# Source files from the user. Kept out of git.
-/PLAN/source/
+# Internal notes and source files. The repository is public.
+/DOCS/
+/PLAN/
+/CLAUDE.md
