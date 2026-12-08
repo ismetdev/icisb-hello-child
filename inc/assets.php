@@ -82,5 +82,7 @@ function icisb_child_enqueue_assets() {
 	}
 
 	icisb_child_enqueue_script( 'header' );
+	icisb_child_enqueue_style( 'motion', array( 'icisb-child-components' ) );
+	icisb_child_enqueue_script( 'motion' );
 }
 add_action( 'wp_enqueue_scripts', 'icisb_child_enqueue_assets' );
