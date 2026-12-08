@@ -1,0 +1,19 @@
+# Line endings are LF in the repository and in the working tree.
+* text=auto eol=lf
+
+*.png   binary
+*.jpg   binary
+*.webp  binary
+*.woff2 binary
+*.mo    binary
+
+# Development files, not part of a theme install.
+# Keep in step with the exclude list in .github/workflows/release.yml.
+/.editorconfig   export-ignore
+/.gitattributes  export-ignore
+/.github         export-ignore
+/.gitignore      export-ignore
+/phpcs.xml.dist  export-ignore
+/DOCS            export-ignore
+/PLAN            export-ignore
+/CLAUDE.md       export-ignore

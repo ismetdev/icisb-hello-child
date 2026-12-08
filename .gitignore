@@ -1,0 +1,19 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+node_modules/
+/vendor/
+/build/
+*.zip
+*.log
+
+# Secrets and local settings
+.env
+*.local
+.mcp.json
+.claude/settings.local.json
+
+# Source files from the user. Kept out of git.
+/PLAN/source/
