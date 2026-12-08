@@ -43,6 +43,7 @@ function icisb_child_enqueue_assets() {
 	icisb_child_enqueue_style( 'base', array( 'icisb-child-tokens' ) );
 	icisb_child_enqueue_style( 'components', array( 'icisb-child-base' ) );
 	icisb_child_enqueue_style( 'header', array( 'icisb-child-components' ) );
+	icisb_child_enqueue_style( 'footer', array( 'icisb-child-components' ) );
 
 	wp_enqueue_script(
 		'icisb-child-header',

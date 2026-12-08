@@ -33,6 +33,10 @@ add_action( 'after_setup_theme', 'icisb_child_register_menus' );
  * @return array[] Each with label and url.
  */
 function icisb_child_fallback_links( $location ) {
+	if ( 'footer-quick-links' === $location ) {
+		return array_merge( icisb_child_fallback_links( 'primary' ), icisb_child_fallback_links( 'header-utility' ) );
+	}
+
 	if ( 'header-utility' === $location ) {
 		$privacy = icisb_child_site_details()['privacy_policy_url'];
 

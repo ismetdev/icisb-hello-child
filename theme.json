@@ -16,6 +16,7 @@
         { "slug": "card-brown", "name": "Card brown", "color": "#4B3510" },
         { "slug": "ink", "name": "Ink", "color": "#1D1D1F" },
         { "slug": "muted", "name": "Muted", "color": "#6B6B6B" },
+        { "slug": "on-dark-muted", "name": "Muted on dark", "color": "#CCCCCC" },
         { "slug": "parchment", "name": "Parchment", "color": "#F5F5F7" },
         { "slug": "white", "name": "White", "color": "#FFFFFF" },
         { "slug": "focus", "name": "Focus", "color": "#2B6CC4" },

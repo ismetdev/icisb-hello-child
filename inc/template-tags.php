@@ -30,3 +30,28 @@ function icisb_child_icon( $name ) {
 		esc_attr( $paths[ $name ] )
 	);
 }
+
+/**
+ * Print a decorative social platform icon.
+ *
+ * @param string $name facebook, instagram, linkedin, x, youtube or tiktok.
+ */
+function icisb_child_social_icon( $name ) {
+	$paths = array(
+		'facebook'  => 'M14 9V7c0-.7.3-1 1.1-1H17V3h-2.6C11.6 3 10 4.6 10 7v2H8v3h2v9h4v-9h2.7l.3-3z',
+		'instagram' => 'M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3zm4 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm4.5-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z',
+		'linkedin'  => 'M5 9h3v10H5zM6.5 4a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 9h2.9v1.4c.5-.9 1.6-1.6 3.1-1.6 3 0 3.6 2 3.6 4.6V19h-3v-5c0-1.2 0-2.7-1.7-2.7S13 12.6 13 13.9V19h-3z',
+		'x'         => 'M18.2 2.25h3.3l-7.2 8.26 8.5 11.24h-6.6l-5.2-6.8-5.95 6.8H1.7l7.7-8.84L1.25 2.25H8.1l4.7 6.2zm-1.15 17.5h1.83L7.05 4.15H5.08z',
+		'youtube'   => 'M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z',
+		'tiktok'    => 'M16.5 3c.3 2.3 1.8 3.9 4 4.1v3c-1.5 0-2.9-.5-4-1.3v6.4a5.7 5.7 0 1 1-4.8-5.6v3.1a2.7 2.7 0 1 0 1.8 2.5V3z',
+	);
+
+	if ( ! isset( $paths[ $name ] ) ) {
+		return;
+	}
+
+	printf(
+		'<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="%s"/></svg>',
+		esc_attr( $paths[ $name ] )
+	);
+}
