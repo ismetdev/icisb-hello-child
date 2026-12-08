@@ -6,5 +6,5 @@ Template: hello-elementor
 
 == Changelog ==
 
-= 0.1.0 =
-* Not released. Repo setup.
+= 1.0.0 =
+* First version: header, footer, home page, programmes, registration, blog, calendar, about, clients and page templates.

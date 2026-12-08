@@ -407,3 +407,9 @@
   opacity: 0.55;
   cursor: progress;
 }
+
+/* The day, month and year parts take focus inside the field, so ring the whole box. */
+.icisb-field__control[type="date"]:focus-within {
+  outline: 2px solid var(--icisb-focus);
+  outline-offset: 2px;
+}
