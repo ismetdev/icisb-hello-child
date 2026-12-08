@@ -1,0 +1,14 @@
+<?php
+/**
+ * Theme bootstrap: constants and includes only.
+ *
+ * @package ICISB_Hello_Child
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+define( 'ICISB_CHILD_VERSION', '0.1.0' );
+define( 'ICISB_CHILD_DIR', get_stylesheet_directory() );
+define( 'ICISB_CHILD_URI', get_stylesheet_directory_uri() );
+
+require_once ICISB_CHILD_DIR . '/inc/setup.php';

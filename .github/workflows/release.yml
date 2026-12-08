@@ -1,0 +1,39 @@
+name: Build zip and publish release on tag
+
+# Runs on a version tag like v1.0.0. Builds icisb-hello-child.zip on Linux,
+# creates the GitHub Release and attaches the zip.
+# Keep the exclude list in step with the export-ignore list in .gitattributes.
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Build theme zip
+        run: |
+          mkdir -p build/icisb-hello-child
+          for item in $(ls -A | grep -vE '^(\.git|\.github|\.gitattributes|\.gitignore|\.editorconfig|\.claude|DOCS|PLAN|CLAUDE\.md|phpcs\.xml\.dist|vendor|node_modules|build)$'); do
+            cp -r "$item" build/icisb-hello-child/
+          done
+          cd build
+          zip -rq ../icisb-hello-child.zip icisb-hello-child
+          cd ..
+          unzip -l icisb-hello-child.zip
+          unzip -l icisb-hello-child.zip | grep -q "icisb-hello-child/style.css"
+          unzip -l icisb-hello-child.zip | grep -q "icisb-hello-child/functions.php"
+
+      - name: Create release and attach zip
+        uses: softprops/action-gh-release@v2
+        with:
+          files: icisb-hello-child.zip
