@@ -56,7 +56,7 @@ $icisb_child_pillars = array(
 		'icon'    => 'bulb',
 		'title'   => __( 'Innovation & Strategic Collaboration', 'icisb-child' ),
 		'tagline' => __( 'Connecting Ideas. Creating Impact.', 'icisb-child' ),
-		'text'    => __( 'Promote innovation, knowledge transfer, academic-industry partnerships, and collaborative solutions.', 'icisb-child' ),
+		'text'    => __( 'We promote innovation, knowledge transfer, academic-industry partnerships, and collaborative solutions.', 'icisb-child' ),
 		'points'  => array(
 			__( 'University–Industry Collaboration', 'icisb-child' ),
 			__( 'Innovation and Knowledge Transfer', 'icisb-child' ),
