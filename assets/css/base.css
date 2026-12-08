@@ -38,8 +38,13 @@
   margin: 0 0 1rem;
 }
 
-:where([hidden], template) {
+:where(template) {
   display: none;
+}
+
+/* !important: no class may reveal a hidden element, such as a form honeypot. */
+[hidden]:not([hidden="until-found"]) {
+  display: none !important;
 }
 
 :where(button, input, select, textarea) {
