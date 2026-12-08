@@ -45,6 +45,10 @@ function icisb_child_enqueue_assets() {
 	icisb_child_enqueue_style( 'header', array( 'icisb-child-components' ) );
 	icisb_child_enqueue_style( 'footer', array( 'icisb-child-components' ) );
 
+	if ( is_page_template( 'page-templates/home.php' ) ) {
+		icisb_child_enqueue_style( 'home', array( 'icisb-child-components' ) );
+	}
+
 	wp_enqueue_script(
 		'icisb-child-header',
 		ICISB_CHILD_URI . '/assets/js/header.js',

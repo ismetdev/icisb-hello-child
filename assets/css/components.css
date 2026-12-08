@@ -84,6 +84,11 @@
   transform: none;
 }
 
+.icisb-btn--arrow::after {
+  content: "\2192";
+  content: "\2192" / "";
+}
+
 /* Cards */
 .icisb-card {
   display: flex;

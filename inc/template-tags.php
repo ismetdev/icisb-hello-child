@@ -10,7 +10,7 @@ defined( 'ABSPATH' ) || exit;
 /**
  * Print a decorative line icon.
  *
- * @param string $name search, menu, close or chevron.
+ * @param string $name Key of the path list below.
  */
 function icisb_child_icon( $name ) {
 	$paths = array(
@@ -18,6 +18,13 @@ function icisb_child_icon( $name ) {
 		'menu'    => 'M4 7h16M4 12h16M4 17h16',
 		'close'   => 'M6 6l12 12M18 6L6 18',
 		'chevron' => 'M6 9l6 6 6-6',
+		'building' => 'M5 21V4h10v17M15 9h4v12M3 21h18M8 8h4M8 12h4M8 16h4',
+		'link'     => 'M9 15l6-6M11 7l2-2a4 4 0 0 1 6 6l-2 2M13 17l-2 2a4 4 0 0 1-6-6l2-2',
+		'target'   => 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8',
+		'award'    => 'M12 3a6 6 0 1 0 0 12a6 6 0 1 0 0-12M8.5 14L7 21l5-3 5 3-1.5-7',
+		'users'    => 'M9 5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M3 20a6 6 0 0 1 12 0M16 5a3.5 3.5 0 0 1 0 7M18 14.5a6 6 0 0 1 3 5.5',
+		'cap'      => 'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6',
+		'bulb'     => 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5.9 1.2.9 2.1h5.2c0-.9.3-1.6.9-2.1A6 6 0 0 0 12 3',
 	);
 
 	if ( ! isset( $paths[ $name ] ) ) {

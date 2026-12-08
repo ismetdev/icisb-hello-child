@@ -1,0 +1,246 @@
+/**
+ * Home page sections.
+ */
+
+.icisb-title-display {
+  font-size: var(--icisb-text-display);
+  line-height: 1.1;
+}
+
+.icisb-home .icisb-eyebrow {
+  margin-bottom: 0.75rem;
+}
+
+/* Banner */
+.icisb-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.icisb-banner__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Scrim keeps the text readable over a photo. */
+.icisb-banner__photo + .icisb-banner__inner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--icisb-navy-deep) 86%, transparent);
+}
+
+@media (min-width: 768px) {
+  .icisb-banner__photo + .icisb-banner__inner::before {
+    background: linear-gradient(90deg, rgba(8, 24, 47, 0.94) 0%, rgba(8, 24, 47, 0.8) 48%, rgba(8, 24, 47, 0.25) 100%);
+  }
+}
+
+.icisb-banner__inner {
+  position: relative;
+  z-index: 1;
+  padding-block: var(--icisb-space-section);
+}
+
+.icisb-banner__text {
+  max-width: 40rem;
+}
+
+.icisb-banner__accent {
+  display: block;
+  color: var(--icisb-gold);
+}
+
+.icisb-banner__sub {
+  font-weight: 600;
+}
+
+.icisb-banner__description {
+  color: var(--icisb-on-dark-muted);
+}
+
+.icisb-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.icisb-banner__strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.5rem 1.5rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  font-size: var(--icisb-text-fine);
+  letter-spacing: 0.2em;
+  list-style: none;
+}
+
+/* Separators only where the strip fits on one line. */
+@media (min-width: 640px) {
+  .icisb-banner__strip {
+    column-gap: 0;
+  }
+
+  .icisb-banner__strip li + li::before {
+    content: "|";
+    margin-inline: 0.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .icisb-banner__strip {
+    justify-content: flex-end;
+  }
+}
+
+/* About */
+.icisb-about__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 2.5rem;
+}
+
+@media (min-width: 1024px) {
+  .icisb-about__grid {
+    grid-template-columns: 3fr 2fr;
+  }
+
+  .icisb-about__grid:has(.icisb-about__photo) {
+    grid-template-columns: 5fr 5fr 4fr;
+  }
+}
+
+.icisb-about__photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--icisb-radius-small);
+  object-fit: cover;
+}
+
+.icisb-about__highlights {
+  margin: 0;
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--icisb-radius-card);
+  background: var(--icisb-parchment);
+  list-style: none;
+}
+
+.icisb-about__highlights li {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding-block: 0.875rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.icisb-about__highlights li:last-child {
+  border-bottom: 0;
+}
+
+.icisb-about__icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--icisb-gold) 16%, transparent);
+  color: var(--icisb-gold-ink);
+}
+
+/* Services */
+.icisb-services__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 1024px) {
+  .icisb-services__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.icisb-pillar__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+}
+
+.icisb-pillar .icisb-card__body {
+  padding: 1.5rem;
+}
+
+.icisb-pillar__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.icisb-pillar__number {
+  color: rgba(255, 255, 255, 0.28);
+  font-size: var(--icisb-text-section);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.icisb-pillar__icon {
+  color: var(--icisb-gold-light);
+}
+
+.icisb-pillar__icon svg {
+  display: block;
+  width: 1.875rem;
+  height: 1.875rem;
+}
+
+.icisb-pillar__badge {
+  margin-left: auto;
+  background: var(--icisb-white);
+}
+
+.icisb-pillar__title {
+  font-size: var(--icisb-text-lead);
+}
+
+.icisb-pillar__tagline {
+  color: var(--icisb-gold-light);
+  font-weight: 600;
+}
+
+.icisb-pillar__points {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-pillar__points li {
+  position: relative;
+  padding-left: 1.5rem;
+  line-height: 1.35;
+}
+
+.icisb-pillar__points li::before {
+  content: "";
+  position: absolute;
+  top: 0.35em;
+  left: 0.125rem;
+  width: 0.6875rem;
+  height: 0.375rem;
+  border-bottom: 2px solid var(--icisb-gold);
+  border-left: 2px solid var(--icisb-gold);
+  transform: rotate(-45deg);
+}
