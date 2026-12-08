@@ -1,0 +1,53 @@
+/**
+ * Short aliases for the theme.json tokens. Change values in theme.json only.
+ */
+
+/*
+ * Declared here, not in theme.json: WordPress names a theme.json font face after
+ * the first family in the stack, which is -apple-system.
+ */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/inter-variable-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --icisb-navy: var(--wp--preset--color--navy);
+  --icisb-navy-deep: var(--wp--preset--color--navy-deep);
+  --icisb-gold: var(--wp--preset--color--gold);
+  --icisb-gold-hover: var(--wp--preset--color--gold-hover);
+  --icisb-gold-light: var(--wp--preset--color--gold-light);
+  --icisb-gold-ink: var(--wp--preset--color--gold-ink);
+  --icisb-card-navy: var(--wp--preset--color--card-navy);
+  --icisb-card-teal: var(--wp--preset--color--card-teal);
+  --icisb-card-brown: var(--wp--preset--color--card-brown);
+  --icisb-ink: var(--wp--preset--color--ink);
+  --icisb-muted: var(--wp--preset--color--muted);
+  --icisb-parchment: var(--wp--preset--color--parchment);
+  --icisb-white: var(--wp--preset--color--white);
+  --icisb-focus: var(--wp--preset--color--focus);
+  --icisb-error: var(--wp--preset--color--error);
+
+  --icisb-font: var(--wp--preset--font-family--sans);
+  --icisb-text-fine: var(--wp--preset--font-size--fine);
+  --icisb-text-caption: var(--wp--preset--font-size--caption);
+  --icisb-text-body: var(--wp--preset--font-size--body);
+  --icisb-text-tagline: var(--wp--preset--font-size--tagline);
+  --icisb-text-lead: var(--wp--preset--font-size--lead);
+  --icisb-text-section: var(--wp--preset--font-size--section);
+  --icisb-text-display: var(--wp--preset--font-size--display);
+  --icisb-text-hero: var(--wp--preset--font-size--hero);
+
+  --icisb-radius-small: var(--wp--custom--radius--small);
+  --icisb-radius-medium: var(--wp--custom--radius--medium);
+  --icisb-radius-card: var(--wp--custom--radius--card);
+  --icisb-radius-pill: var(--wp--custom--radius--pill);
+  --icisb-space-section: var(--wp--custom--space--section);
+  --icisb-space-gutter: var(--wp--custom--space--gutter);
+  --icisb-width-wrap: var(--wp--custom--width--wrap);
+  --icisb-ease: var(--wp--custom--ease);
+}

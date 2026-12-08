@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "navy", "name": "Navy", "color": "#0B2545" },
+        { "slug": "navy-deep", "name": "Navy deep", "color": "#08182F" },
+        { "slug": "gold", "name": "Gold", "color": "#C9A227" },
+        { "slug": "gold-hover", "name": "Gold hover", "color": "#D8B23A" },
+        { "slug": "gold-light", "name": "Gold light", "color": "#E3C25A" },
+        { "slug": "gold-ink", "name": "Gold ink", "color": "#8A6D0F" },
+        { "slug": "card-navy", "name": "Card navy", "color": "#12305A" },
+        { "slug": "card-teal", "name": "Card teal", "color": "#0F4A4D" },
+        { "slug": "card-brown", "name": "Card brown", "color": "#4B3510" },
+        { "slug": "ink", "name": "Ink", "color": "#1D1D1F" },
+        { "slug": "muted", "name": "Muted", "color": "#6B6B6B" },
+        { "slug": "parchment", "name": "Parchment", "color": "#F5F5F7" },
+        { "slug": "white", "name": "White", "color": "#FFFFFF" },
+        { "slug": "focus", "name": "Focus", "color": "#2B6CC4" },
+        { "slug": "error", "name": "Error", "color": "#B00020" }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": false,
+      "fontFamilies": [
+        {
+          "slug": "sans",
+          "name": "Sans",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Inter\", \"Segoe UI\", Roboto, sans-serif"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "fine", "name": "Fine", "size": "clamp(0.75rem, 0.05vw + 0.74rem, 0.8125rem)" },
+        { "slug": "caption", "name": "Caption", "size": "clamp(0.875rem, 0.05vw + 0.865rem, 0.9375rem)" },
+        { "slug": "body", "name": "Body", "size": "clamp(1rem, 0.15vw + 0.97rem, 1.0625rem)" },
+        { "slug": "tagline", "name": "Tagline", "size": "clamp(1.1875rem, 0.3vw + 1.12rem, 1.3125rem)" },
+        { "slug": "lead", "name": "Lead", "size": "clamp(1.1875rem, 1vw + 0.9rem, 1.75rem)" },
+        { "slug": "section", "name": "Section", "size": "clamp(1.5rem, 1.6vw + 1rem, 2.125rem)" },
+        { "slug": "display", "name": "Display", "size": "clamp(1.75rem, 2.2vw + 1rem, 2.5rem)" },
+        { "slug": "hero", "name": "Hero", "size": "clamp(1.75rem, 3.2vw + 1rem, 3.5rem)" }
+      ]
+    },
+    "custom": {
+      "radius": {
+        "small": "8px",
+        "medium": "11px",
+        "card": "18px",
+        "pill": "9999px"
+      },
+      "space": {
+        "section": "clamp(3rem, 4vw + 2rem, 5rem)",
+        "gutter": "clamp(1rem, 2vw + 0.5rem, 1.5rem)"
+      },
+      "width": {
+        "wrap": "80rem"
+      },
+      "ease": "cubic-bezier(0.25, 1, 0.5, 1)"
+    }
+  }
+}
