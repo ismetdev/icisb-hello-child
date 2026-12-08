@@ -36,6 +36,26 @@ function icisb_child_enqueue_style( $name, $deps = array() ) {
 }
 
 /**
+ * Enqueue a deferred theme script from assets/js.
+ *
+ * @param string $name File name without extension.
+ */
+function icisb_child_enqueue_script( $name ) {
+	$path = '/assets/js/' . $name . '.js';
+
+	wp_enqueue_script(
+		'icisb-child-' . $name,
+		ICISB_CHILD_URI . $path,
+		array(),
+		icisb_child_asset_version( $path ),
+		array(
+			'strategy'  => 'defer',
+			'in_footer' => true,
+		)
+	);
+}
+
+/**
  * Enqueue the sitewide styles. Tokens load everywhere so Elementor pages can use them.
  */
 function icisb_child_enqueue_assets() {
@@ -47,17 +67,9 @@ function icisb_child_enqueue_assets() {
 
 	if ( is_page_template( 'page-templates/home.php' ) ) {
 		icisb_child_enqueue_style( 'home', array( 'icisb-child-components' ) );
+		icisb_child_enqueue_script( 'filters' );
 	}
 
-	wp_enqueue_script(
-		'icisb-child-header',
-		ICISB_CHILD_URI . '/assets/js/header.js',
-		array(),
-		icisb_child_asset_version( '/assets/js/header.js' ),
-		array(
-			'strategy'  => 'defer',
-			'in_footer' => true,
-		)
-	);
+	icisb_child_enqueue_script( 'header' );
 }
 add_action( 'wp_enqueue_scripts', 'icisb_child_enqueue_assets' );

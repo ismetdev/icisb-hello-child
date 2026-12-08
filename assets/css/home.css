@@ -244,3 +244,25 @@
   border-left: 2px solid var(--icisb-gold);
   transform: rotate(-45deg);
 }
+
+/* Training */
+.icisb-training__intro {
+  max-width: 44rem;
+}
+
+.icisb-training__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+
+.icisb-training__toolbar .icisb-filters {
+  flex: 1 1 36rem;
+}
+
+[aria-busy="true"] {
+  opacity: 0.6;
+}

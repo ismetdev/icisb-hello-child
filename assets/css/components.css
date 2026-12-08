@@ -304,3 +304,97 @@
 .icisb-result > :last-child {
   margin-bottom: 0;
 }
+
+/* Programme cards and filters */
+.icisb-programmes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .icisb-programmes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .icisb-programmes {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.icisb-programme__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.icisb-programme__title {
+  font-size: var(--icisb-text-tagline);
+}
+
+.icisb-programme__meta {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0;
+  font-size: var(--icisb-text-caption);
+  line-height: 1.35;
+  list-style: none;
+}
+
+.icisb-programme__meta li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.icisb-programme__meta .icisb-icon {
+  flex-shrink: 0;
+  width: 1rem;
+  height: 1rem;
+  color: var(--icisb-gold-ink);
+}
+
+.icisb-programme .icisb-card__actions .icisb-btn {
+  flex: 1;
+}
+
+.icisb-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.icisb-filters .icisb-field {
+  flex: 1 1 12rem;
+}
+
+:root .icisb-filters select.icisb-field__control {
+  border-radius: var(--icisb-radius-pill);
+  font-size: var(--icisb-text-caption);
+}
+
+/* With scripting the results update on change, so the button is not needed. */
+@media (scripting: enabled) {
+  :root .icisb-filters__submit {
+    position: absolute;
+    width: 1px;
+    min-height: 0;
+    height: 1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  :root .icisb-filters__submit:focus-visible {
+    padding: 0.6875rem 1.375rem;
+    position: static;
+    width: auto;
+    height: auto;
+    min-height: 44px;
+    clip-path: none;
+  }
+}
