@@ -18,3 +18,4 @@ require_once ICISB_CHILD_DIR . '/inc/template-tags.php';
 require_once ICISB_CHILD_DIR . '/inc/menus.php';
 require_once ICISB_CHILD_DIR . '/inc/images.php';
 require_once ICISB_CHILD_DIR . '/inc/programmes.php';
+require_once ICISB_CHILD_DIR . '/inc/forms.php';

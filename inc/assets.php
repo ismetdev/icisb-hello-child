@@ -68,6 +68,7 @@ function icisb_child_enqueue_assets() {
 	if ( is_page_template( 'page-templates/home.php' ) ) {
 		icisb_child_enqueue_style( 'home', array( 'icisb-child-components' ) );
 		icisb_child_enqueue_script( 'filters' );
+		icisb_child_enqueue_script( 'forms' );
 	}
 
 	icisb_child_enqueue_script( 'header' );

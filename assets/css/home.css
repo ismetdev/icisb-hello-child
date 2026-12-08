@@ -266,3 +266,183 @@
 [aria-busy="true"] {
   opacity: 0.6;
 }
+
+/* Why choose us */
+.icisb-why__grid,
+.icisb-contact-section__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 2.5rem;
+}
+
+@media (min-width: 1024px) {
+  .icisb-why__grid {
+    grid-template-columns: 7fr 5fr;
+  }
+
+  .icisb-contact-section__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+}
+
+.icisb-values {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .icisb-values {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.icisb-values__item {
+  padding: 1.25rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: var(--icisb-radius-card);
+  background: var(--icisb-white);
+}
+
+.icisb-values__item h3 {
+  margin-block: 0.75rem 0.375rem;
+  font-size: var(--icisb-text-body);
+}
+
+.icisb-values__item p {
+  margin: 0;
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-corporate__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 6;
+  object-fit: cover;
+}
+
+.icisb-corporate__body,
+.icisb-contact-section__form {
+  padding: 1.5rem;
+}
+
+.icisb-corporate__title {
+  font-size: var(--icisb-text-section);
+}
+
+.icisb-corporate__points {
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-corporate__form summary {
+  list-style: none;
+}
+
+.icisb-corporate__form summary::-webkit-details-marker {
+  display: none;
+}
+
+.icisb-corporate__form[open] summary {
+  margin-bottom: 1.25rem;
+}
+
+/* Partners */
+.icisb-sectors,
+.icisb-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  text-align: center;
+  list-style: none;
+}
+
+.icisb-sectors li {
+  display: flex;
+  flex: 1 1 8rem;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.625rem;
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-sectors__icon {
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 50%;
+  background: var(--icisb-parchment);
+  color: var(--icisb-navy);
+}
+
+.icisb-sectors__icon svg {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.icisb-logos {
+  align-items: center;
+}
+
+.icisb-logos img {
+  width: auto;
+  max-width: 10rem;
+  max-height: 4rem;
+}
+
+/* Latest updates */
+.icisb-updates__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.icisb-updates__head h2 {
+  margin: 0;
+}
+
+.icisb-updates__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .icisb-updates__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.icisb-news__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.icisb-news__title {
+  font-size: var(--icisb-text-body);
+}
+
+/* Contact */
+.icisb-contact-section .icisb-contact__row {
+  padding-block: 0.625rem;
+}
+
+.icisb-contact-section .icisb-contact dt {
+  color: var(--icisb-muted);
+  font-size: var(--icisb-text-caption);
+}

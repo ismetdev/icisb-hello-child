@@ -398,3 +398,12 @@
     clip-path: none;
   }
 }
+
+.icisb-field__required {
+  color: var(--icisb-error);
+}
+
+:root .icisb-btn[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: progress;
+}

@@ -11,7 +11,7 @@ get_header();
 ?>
 <main id="content" class="icisb-home">
 	<?php
-	foreach ( array( 'banner', 'about', 'services', 'training' ) as $icisb_child_section ) {
+	foreach ( array( 'banner', 'about', 'services', 'training', 'why', 'partners', 'updates', 'contact' ) as $icisb_child_section ) {
 		get_template_part( 'template-parts/home/' . $icisb_child_section );
 	}
 	?>
