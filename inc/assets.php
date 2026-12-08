@@ -42,5 +42,17 @@ function icisb_child_enqueue_assets() {
 	icisb_child_enqueue_style( 'tokens' );
 	icisb_child_enqueue_style( 'base', array( 'icisb-child-tokens' ) );
 	icisb_child_enqueue_style( 'components', array( 'icisb-child-base' ) );
+	icisb_child_enqueue_style( 'header', array( 'icisb-child-components' ) );
+
+	wp_enqueue_script(
+		'icisb-child-header',
+		ICISB_CHILD_URI . '/assets/js/header.js',
+		array(),
+		icisb_child_asset_version( '/assets/js/header.js' ),
+		array(
+			'strategy'  => 'defer',
+			'in_footer' => true,
+		)
+	);
 }
 add_action( 'wp_enqueue_scripts', 'icisb_child_enqueue_assets' );
