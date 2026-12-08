@@ -7,6 +7,10 @@
 
 defined( 'ABSPATH' ) || exit;
 
+// The theme has its own base styles. Switch off the parent's reset.css and theme.css.
+add_filter( 'hello_elementor_enqueue_style', '__return_false' );
+add_filter( 'hello_elementor_enqueue_theme_style', '__return_false' );
+
 /**
  * Cache-busting version for a theme file.
  *
@@ -20,14 +24,23 @@ function icisb_child_asset_version( $path ) {
 }
 
 /**
- * Enqueue front-end styles. Tokens load sitewide so Elementor pages can use them.
+ * Enqueue a theme stylesheet from assets/css.
+ *
+ * @param string   $name File name without extension.
+ * @param string[] $deps Handles it depends on.
+ */
+function icisb_child_enqueue_style( $name, $deps = array() ) {
+	$path = '/assets/css/' . $name . '.css';
+
+	wp_enqueue_style( 'icisb-child-' . $name, ICISB_CHILD_URI . $path, $deps, icisb_child_asset_version( $path ) );
+}
+
+/**
+ * Enqueue the sitewide styles. Tokens load everywhere so Elementor pages can use them.
  */
 function icisb_child_enqueue_assets() {
-	wp_enqueue_style(
-		'icisb-child-tokens',
-		ICISB_CHILD_URI . '/assets/css/tokens.css',
-		array(),
-		icisb_child_asset_version( '/assets/css/tokens.css' )
-	);
+	icisb_child_enqueue_style( 'tokens' );
+	icisb_child_enqueue_style( 'base', array( 'icisb-child-tokens' ) );
+	icisb_child_enqueue_style( 'components', array( 'icisb-child-base' ) );
 }
 add_action( 'wp_enqueue_scripts', 'icisb_child_enqueue_assets' );
