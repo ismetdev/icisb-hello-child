@@ -238,6 +238,7 @@ function icisb_child_shape_event( array $item ) {
 			'venue'      => '',
 			'mode'       => '',
 			'categories' => array(),
+			'is_sample'  => false,
 		)
 	);
 }
@@ -279,12 +280,13 @@ function icisb_child_shape_partner( array $item ) {
 	$item = icisb_child_shape(
 		$item,
 		array(
-			'id'      => 0,
-			'name'    => '',
-			'type'    => '',
-			'sector'  => $sector,
-			'url'     => '',
-			'logo_id' => 0,
+			'id'        => 0,
+			'name'      => '',
+			'type'      => '',
+			'sector'    => $sector,
+			'url'       => '',
+			'logo_id'   => 0,
+			'is_sample' => false,
 		)
 	);
 
