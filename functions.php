@@ -19,3 +19,5 @@ require_once ICISB_CHILD_DIR . '/inc/menus.php';
 require_once ICISB_CHILD_DIR . '/inc/images.php';
 require_once ICISB_CHILD_DIR . '/inc/programmes.php';
 require_once ICISB_CHILD_DIR . '/inc/forms.php';
+require_once ICISB_CHILD_DIR . '/inc/pages.php';
+require_once ICISB_CHILD_DIR . '/inc/calendar.php';

@@ -69,6 +69,16 @@ function icisb_child_enqueue_assets() {
 		icisb_child_enqueue_style( 'home', array( 'icisb-child-components' ) );
 		icisb_child_enqueue_script( 'filters' );
 		icisb_child_enqueue_script( 'forms' );
+	} else {
+		icisb_child_enqueue_style( 'pages', array( 'icisb-child-components' ) );
+	}
+
+	if ( is_page_template( 'page-templates/programmes.php' ) ) {
+		icisb_child_enqueue_script( 'filters' );
+	}
+
+	if ( is_page_template( 'page-templates/register.php' ) ) {
+		icisb_child_enqueue_script( 'forms' );
 	}
 
 	icisb_child_enqueue_script( 'header' );

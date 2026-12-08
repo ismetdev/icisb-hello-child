@@ -1,0 +1,363 @@
+/**
+ * Inner pages: header, content, programmes, blog, search, calendar, clients.
+ */
+
+.icisb-page {
+  padding-bottom: var(--icisb-space-section);
+}
+
+.icisb-page-header {
+  margin-bottom: 2rem;
+  padding-block: 3rem 2rem;
+  background: var(--icisb-parchment);
+}
+
+.icisb-page-header h1 {
+  margin: 0;
+}
+
+.icisb-page-header__lead {
+  max-width: 45rem;
+  margin: 1rem 0 0;
+  font-size: var(--icisb-text-lead);
+}
+
+.icisb-breadcrumbs {
+  margin-bottom: 1rem;
+  font-size: var(--icisb-text-caption);
+}
+
+/* Editor content */
+.icisb-prose {
+  max-width: 52rem;
+}
+
+/* Inside a page: keep the left edge of the page header, limit the line length. */
+.icisb-prose.icisb-wrap,
+.icisb-form-page.icisb-wrap {
+  max-width: var(--icisb-width-wrap);
+}
+
+.icisb-prose.icisb-wrap > *,
+.icisb-form-page.icisb-wrap > * {
+  max-width: 52rem;
+}
+
+.icisb-prose :where(h2) {
+  margin-top: 2rem;
+}
+
+.icisb-prose__image {
+  display: block;
+  width: 100%;
+  margin-bottom: 1.5rem;
+  border-radius: var(--icisb-radius-card);
+}
+
+.icisb-prose .wp-element-button {
+  display: inline-block;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--icisb-radius-pill);
+  background: var(--icisb-navy);
+  color: var(--icisb-white);
+  text-decoration: none;
+}
+
+.icisb-notice {
+  padding: 1rem;
+  border-left: 4px solid var(--icisb-navy);
+  border-radius: var(--icisb-radius-medium);
+  background: var(--icisb-parchment);
+}
+
+.icisb-notice--warning {
+  border-left-color: var(--icisb-error);
+  font-weight: 600;
+}
+
+/* Facts lists */
+.icisb-facts {
+  width: 100%;
+  margin: 0;
+}
+
+.icisb-facts div {
+  padding-block: 0.5rem;
+}
+
+.icisb-facts dt {
+  color: var(--icisb-muted);
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-facts dd {
+  margin: 0;
+}
+
+/* Single programme */
+.icisb-programme-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 2rem;
+}
+
+.icisb-programme-page .icisb-prose {
+  max-width: none;
+}
+
+@media (min-width: 900px) {
+  .icisb-programme-page {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  }
+}
+
+.icisb-sessions {
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-sessions li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  padding-block: 0.625rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+/* Programme list and register */
+.icisb-programme-list .icisb-filters {
+  margin-bottom: 1.5rem;
+}
+
+/* Pagination */
+.icisb-pagination {
+  margin-top: 2rem;
+}
+
+.icisb-pagination .nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.icisb-pagination .page-numbers {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--icisb-navy);
+  border-radius: var(--icisb-radius-pill);
+  text-decoration: none;
+}
+
+.icisb-pagination .current {
+  background: var(--icisb-navy);
+  color: var(--icisb-white);
+}
+
+/* Blog */
+.icisb-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.icisb-chips a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 1.25rem;
+  border: 1px solid var(--icisb-navy);
+  border-radius: var(--icisb-radius-pill);
+  text-decoration: none;
+}
+
+.icisb-chips a[aria-current="page"] {
+  background: var(--icisb-navy);
+  color: var(--icisb-white);
+}
+
+.icisb-post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+}
+
+.icisb-news__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.icisb-news__title {
+  font-size: var(--icisb-text-tagline);
+}
+
+.icisb-post-meta {
+  color: var(--icisb-muted);
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-prose .post-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0;
+  font-size: var(--icisb-text-caption);
+  list-style: none;
+}
+
+.icisb-event-facts {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--icisb-radius-card);
+  background: var(--icisb-parchment);
+}
+
+/* Search and 404 */
+.icisb-prose .icisb-search {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.icisb-results {
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-results li {
+  padding-block: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.icisb-results h2 {
+  margin: 0 0 0.25rem;
+  font-size: var(--icisb-text-tagline);
+}
+
+/* Calendar */
+.icisb-calendar__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.icisb-calendar__nav h2 {
+  margin: 0;
+}
+
+.icisb-calendar__grid {
+  display: none;
+  table-layout: fixed;
+}
+
+.icisb-calendar__grid td {
+  height: 7rem;
+  padding: 0.5rem;
+  font-size: var(--icisb-text-fine);
+  overflow-wrap: anywhere;
+}
+
+.icisb-calendar__grid ul {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-calendar__grid li {
+  margin-bottom: 0.25rem;
+}
+
+.icisb-calendar__day {
+  font-weight: 600;
+}
+
+.icisb-calendar__list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-calendar__list h3 {
+  font-size: var(--icisb-text-body);
+}
+
+@media (min-width: 768px) {
+  .icisb-calendar__grid {
+    display: table;
+  }
+
+  .icisb-calendar__list {
+    display: none;
+  }
+}
+
+/* About */
+.icisb-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-tiles li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border-radius: var(--icisb-radius-card);
+  background: var(--icisb-white);
+  font-weight: 600;
+  text-align: center;
+}
+
+.icisb-tiles__icon {
+  color: var(--icisb-gold-ink);
+}
+
+.icisb-tiles__icon svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* Our clients */
+.icisb-clients section {
+  margin-bottom: 2.5rem;
+}
+
+.icisb-clients__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-clients__list li {
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.icisb-clients__list img {
+  width: auto;
+  max-height: 4rem;
+}
