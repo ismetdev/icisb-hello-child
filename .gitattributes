@@ -17,3 +17,6 @@
 /DOCS            export-ignore
 /PLAN            export-ignore
 /CLAUDE.md       export-ignore
+
+# Third-party library, kept exactly as released (it uses Windows line endings).
+/lib/plugin-update-checker/** -text
