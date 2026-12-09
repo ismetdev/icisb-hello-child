@@ -14,7 +14,8 @@ $icisb_child_fields = icisb_child_form_schema( $icisb_child_form );
 $icisb_child_action = icisb_child_form_action_url();
 
 if ( ! $icisb_child_fields || ! $icisb_child_action ) {
-	$icisb_child_email = antispambot( get_option( 'admin_email' ) );
+	// Fixed public address, because plugin settings may not be available here.
+	$icisb_child_email = antispambot( 'admin@iiumconsultants.com.my' );
 	?>
 	<p id="<?php echo esc_attr( $icisb_child_form ); ?>-form">
 		<?php esc_html_e( 'This form is not available. Please email us:', 'icisb-child' ); ?>
