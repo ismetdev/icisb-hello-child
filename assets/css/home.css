@@ -29,7 +29,7 @@
 .icisb-banner__photo + .icisb-banner__inner::before {
   content: "";
   position: absolute;
-  inset: 0;
+  inset: 0 calc(50% - 50vw);
   z-index: -1;
   background: color-mix(in srgb, var(--icisb-navy-deep) 86%, transparent);
 }
