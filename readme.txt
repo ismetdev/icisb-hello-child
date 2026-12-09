@@ -8,3 +8,8 @@ Template: hello-elementor
 
 = 1.0.0 =
 * First version: header, footer, home page, programmes, registration, blog, calendar, about, clients and page templates.
+
+== Credits ==
+
+* Photos from Unsplash (Vitaly Gariev) and Pexels (fauxels, Yan Krukau, Beniam, Mikhail Nilov), under the Unsplash and Pexels licences.
+* Inter font, SIL Open Font License 1.1.
