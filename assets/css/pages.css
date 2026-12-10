@@ -121,11 +121,28 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
-  padding-block: 0.625rem;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  margin-bottom: 0.75rem;
+  padding: 0.875rem 1rem;
+  border-left: 4px solid var(--icisb-gold);
+  border-radius: var(--icisb-radius-small, 4px);
+  background: var(--icisb-parchment);
+}
+
+@media (min-width: 900px) {
+  .icisb-programme-page__facts {
+    position: sticky;
+    top: 7rem;
+  }
 }
 
 /* Programme list and register */
+.icisb-programme-list {
+  width: 100%;
+  max-width: var(--icisb-width-wrap);
+  margin-inline: auto;
+  padding-inline: var(--icisb-space-gutter);
+}
+
 .icisb-programme-list .icisb-filters {
   margin-bottom: 1.5rem;
 }
