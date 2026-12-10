@@ -65,6 +65,10 @@ function icisb_child_enqueue_assets() {
 	icisb_child_enqueue_style( 'pages', array( 'icisb-child-components' ) );
 	icisb_child_enqueue_style( 'elementor-polish', array( 'icisb-child-components' ) );
 
+	if ( is_singular( array( 'icisb_consultancy', 'icisb_corporate' ) ) || is_post_type_archive( array( 'icisb_consultancy', 'icisb_corporate' ) ) ) {
+		icisb_child_enqueue_style( 'services', array( 'icisb-child-components' ) );
+	}
+
 	if ( is_page_template( 'page-templates/programmes.php' ) ) {
 		icisb_child_enqueue_script( 'filters' );
 	}

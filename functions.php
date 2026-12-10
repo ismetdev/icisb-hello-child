@@ -22,5 +22,6 @@ require_once ICISB_CHILD_DIR . '/inc/forms.php';
 require_once ICISB_CHILD_DIR . '/inc/pages.php';
 require_once ICISB_CHILD_DIR . '/inc/calendar.php';
 require_once ICISB_CHILD_DIR . '/inc/hero-slider.php';
+require_once ICISB_CHILD_DIR . '/inc/services.php';
 require_once ICISB_CHILD_DIR . '/inc/stand-ins.php';
 require_once ICISB_CHILD_DIR . '/inc/updates.php';
