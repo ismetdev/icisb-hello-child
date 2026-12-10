@@ -361,3 +361,19 @@
   width: auto;
   max-height: 4rem;
 }
+
+/* Site search form (404 and search results). */
+.icisb-search {
+  display: flex;
+  gap: 0.625rem;
+}
+
+.icisb-search .icisb-field__control {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Filters while the list reloads. */
+[aria-busy="true"] {
+  opacity: 0.6;
+}

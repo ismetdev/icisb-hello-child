@@ -256,3 +256,9 @@
     animation: none !important;
   }
 }
+
+/* Space for the sticky Elementor header when jumping to an anchor. */
+html {
+  --icisb-header-height: 4.25rem;
+  scroll-padding-top: calc(var(--icisb-header-height) + 1.25rem);
+}

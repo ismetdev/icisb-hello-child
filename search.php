@@ -17,7 +17,7 @@ get_header();
 	get_template_part( 'template-parts/page/header', null, array( 'title' => $icisb_child_title ) );
 	?>
 	<div class="icisb-prose icisb-wrap">
-		<?php get_template_part( 'template-parts/header/search', null, array( 'id' => 'icisb-search-page' ) ); ?>
+		<?php get_template_part( 'template-parts/page/search', null, array( 'id' => 'icisb-search-page' ) ); ?>
 
 		<?php if ( have_posts() ) : ?>
 			<ul class="icisb-results">
