@@ -63,6 +63,7 @@ function icisb_child_enqueue_assets() {
 	icisb_child_enqueue_style( 'base', array( 'icisb-child-tokens' ) );
 	icisb_child_enqueue_style( 'components', array( 'icisb-child-base' ) );
 	icisb_child_enqueue_style( 'pages', array( 'icisb-child-components' ) );
+	icisb_child_enqueue_style( 'elementor-polish', array( 'icisb-child-components' ) );
 
 	if ( is_page_template( 'page-templates/programmes.php' ) ) {
 		icisb_child_enqueue_script( 'filters' );

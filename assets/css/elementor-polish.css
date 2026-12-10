@@ -1,0 +1,113 @@
+/**
+ * Elementor polish: makes Elementor's own widgets and the add-on's header match
+ * the theme. These are defaults only. A value set in Elementor always wins.
+ *
+ * Helper classes for the Advanced tab, CSS Classes field:
+ * icisb-reveal   fade and rise when scrolled into view (not above the fold)
+ * icisb-narrow   reading width, 980px, centred
+ * icisb-surface  soft parchment background
+ * icisb-rounded  rounded corners on an image or container
+ * icisb-card, icisb-card--lift, icisb-on-dark: see components.css
+ */
+
+/* Buttons: shape and colours come from Elementor Site Settings. */
+:root .elementor-button {
+  min-height: 44px;
+  font-family: var(--icisb-font);
+  transition: background-color 0.2s var(--icisb-ease), transform 0.2s var(--icisb-ease);
+}
+
+:root .elementor-button:active {
+  transform: scale(0.97);
+}
+
+:root .elementor-button:focus-visible {
+  outline: 2px solid var(--icisb-focus);
+  outline-offset: 2px;
+}
+
+/* Text and links */
+.elementor-widget-text-editor :where(p) {
+  margin-block: 0 1em;
+}
+
+.elementor-widget-text-editor :where(p:last-child) {
+  margin-bottom: 0;
+}
+
+/* A link inside text must not rely on colour alone. */
+.elementor-widget-text-editor a:not(.elementor-button) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.elementor-widget-icon-list .elementor-icon-list-item > a:focus-visible,
+.elementor-widget-social-icons a:focus-visible,
+.elementor-widget-image a:focus-visible {
+  outline: 2px solid var(--icisb-focus);
+  outline-offset: 2px;
+}
+
+/* Accordion, toggle and tabs: 44px tap targets and a visible focus ring. */
+.elementor-accordion .elementor-tab-title,
+.elementor-toggle .elementor-tab-title,
+.elementor-tabs .elementor-tab-title {
+  min-height: 44px;
+}
+
+.elementor-accordion .elementor-tab-title:focus-visible,
+.elementor-toggle .elementor-tab-title:focus-visible,
+.elementor-tabs .elementor-tab-title:focus-visible {
+  outline: 2px solid var(--icisb-focus);
+  outline-offset: -2px;
+}
+
+/* Helper classes */
+.icisb-narrow {
+  width: 100%;
+  max-width: 61.25rem;
+  margin-inline: auto;
+}
+
+.icisb-surface {
+  background: var(--icisb-parchment);
+}
+
+.icisb-rounded,
+.icisb-rounded img {
+  border-radius: var(--icisb-radius-card);
+}
+
+/*
+ * Header built with Ultimate Addons for Elementor. It is sticky, and after the
+ * page scrolls it turns translucent with a blur. motion.js sets .icisb-scrolled.
+ */
+#masthead {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--icisb-white);
+}
+
+.admin-bar #masthead {
+  top: var(--wp-admin--admin-bar--height, 0);
+}
+
+@media (max-width: 600px) {
+  /* The admin bar scrolls away on small screens. */
+  .admin-bar #masthead {
+    top: 0;
+  }
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .icisb-scrolled #masthead {
+    background: rgba(255, 255, 255, 0.82);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+  }
+}
+
+.icisb-scrolled #masthead {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+}
