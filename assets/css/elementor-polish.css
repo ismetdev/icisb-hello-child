@@ -310,7 +310,7 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
   color: var(--icisb-gold-light);
 }
 
-.icisb-footer .icisb-socials {
+.icisb-socials {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
@@ -319,10 +319,20 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
   list-style: none;
 }
 
-.icisb-footer .icisb-socials a {
+.icisb-socials a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+}
+
+/* Plugin shortcodes fill their Elementor column and keep room for the button below. */
+.elementor-widget-shortcode {
+  width: 100%;
+}
+
+.icisb-programme-list__more,
+.icisb-news-list__more {
+  margin: 1.5rem 0 0;
 }
 
 .icisb-logo-tile img {
@@ -340,4 +350,9 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
 .icisb-footer__copy a {
   color: var(--icisb-on-dark-muted);
   font-size: var(--icisb-text-fine);
+}
+
+/* Links inside form labels stay underlined, so they do not rely on colour alone. */
+.icisb-field label a {
+  text-decoration: underline;
 }
