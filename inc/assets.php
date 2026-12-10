@@ -75,5 +75,16 @@ function icisb_child_enqueue_assets() {
 
 	icisb_child_enqueue_style( 'motion', array( 'icisb-child-components' ) );
 	icisb_child_enqueue_script( 'motion' );
+	icisb_child_enqueue_script( 'header' );
+	wp_localize_script(
+		'icisb-child-header',
+		'icisbChildHeader',
+		array(
+			'mainMenu'   => __( 'Main', 'icisb-child' ),
+			'footerMenu' => __( 'Footer', 'icisb-child' ),
+			'siteSearch' => __( 'Site search', 'icisb-child' ),
+			'search'     => __( 'Search', 'icisb-child' ),
+		)
+	);
 }
 add_action( 'wp_enqueue_scripts', 'icisb_child_enqueue_assets' );

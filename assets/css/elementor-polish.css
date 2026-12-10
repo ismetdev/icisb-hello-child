@@ -79,35 +79,265 @@
 }
 
 /*
- * Header built with Ultimate Addons for Elementor. It is sticky, and after the
- * page scrolls it turns translucent with a blur. motion.js sets .icisb-scrolled.
+ * Header and footer built with Ultimate Addons for Elementor.
+ * The header is sticky. After the page scrolls it turns translucent with a blur.
+ * motion.js sets .icisb-scrolled, header.js sets .icisb-menu-open.
  */
-#masthead {
+/* The add-on sets .ehf-header #masthead to relative, so these start with body. */
+body.ehf-header #masthead {
   position: sticky;
   top: 0;
   z-index: 60;
   background: var(--icisb-white);
 }
 
-.admin-bar #masthead {
+body.ehf-header.admin-bar #masthead {
   top: var(--wp-admin--admin-bar--height, 0);
 }
 
 @media (max-width: 600px) {
   /* The admin bar scrolls away on small screens. */
-  .admin-bar #masthead {
+  body.ehf-header.admin-bar #masthead {
     top: 0;
   }
 }
 
 @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
-  .icisb-scrolled #masthead {
+  html.icisb-scrolled body.ehf-header #masthead {
     background: rgba(255, 255, 255, 0.82);
     -webkit-backdrop-filter: saturate(180%) blur(20px);
     backdrop-filter: saturate(180%) blur(20px);
   }
 }
 
-.icisb-scrolled #masthead {
+html.icisb-scrolled body.ehf-header #masthead {
   box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+}
+
+/* Side gutters match the page content. */
+.icisb-topbar,
+.icisb-mainbar,
+.icisb-footer {
+  --container-default-padding-left: var(--icisb-space-gutter);
+  --container-default-padding-right: var(--icisb-space-gutter);
+  --container-default-padding-top: 0px;
+  --container-default-padding-bottom: 0px;
+}
+
+/* Nested containers keep the gutter of their parent only. */
+.icisb-footer .e-child {
+  --container-default-padding-left: 0px;
+  --container-default-padding-right: 0px;
+}
+
+/* Top bar */
+.icisb-topbar {
+  background: var(--icisb-parchment);
+}
+
+.icisb-topbar__text {
+  color: var(--icisb-muted);
+  font-size: var(--icisb-text-fine);
+}
+
+.icisb-topbar__text p {
+  margin: 0;
+  line-height: 1.25;
+}
+
+.icisb-topbar__search {
+  flex-shrink: 0;
+  margin-block: -4px;
+}
+
+.icisb-topbar__search .hfe-search-icon-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* Main bar: logo and menu */
+.icisb-mainbar .hfe-nav-menu a.hfe-menu-item {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--icisb-ink);
+  font-size: var(--icisb-text-caption);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.icisb-mainbar .hfe-nav-menu a.hfe-menu-item:hover,
+.icisb-mainbar .hfe-nav-menu .current-menu-item > a.hfe-menu-item {
+  color: var(--icisb-navy);
+}
+
+.icisb-mainbar .hfe-nav-menu .current-menu-item > a.hfe-menu-item {
+  box-shadow: inset 0 -2px 0 var(--icisb-gold);
+}
+
+.hfe-nav-menu a:focus-visible,
+.hfe-nav-menu__toggle:focus-visible,
+.hfe-has-submenu-container:focus-visible {
+  outline: 2px solid var(--icisb-focus);
+  outline-offset: -2px;
+}
+
+.icisb-mainbar .hfe-nav-menu .sub-menu {
+  min-width: 14rem;
+  padding: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: var(--icisb-radius-card);
+  background: var(--icisb-white);
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.12);
+}
+
+.icisb-mainbar .hfe-has-submenu-container {
+  cursor: pointer;
+}
+
+/* Menu button: at least 44px. It is hidden on wide screens by the add-on. */
+@media (max-width: 1024px) {
+  .icisb-mainbar .hfe-nav-menu__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+/*
+ * Phone and tablet menu: a full-height sheet under the header.
+ * !important only where the add-on sets the same values inline from its script.
+ */
+@media (max-width: 1024px) {
+  html.icisb-menu-open {
+    overflow: hidden;
+  }
+
+  html.icisb-menu-open body.ehf-header #masthead {
+    /* A blur would trap the fixed sheet inside the header. */
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: var(--icisb-white);
+  }
+
+  .icisb-mainbar .hfe-nav-menu__toggle.hfe-active-menu + .hfe-dropdown {
+    position: fixed;
+    inset: var(--icisb-sheet-top, 6.25rem) 0 0 0 !important;
+    width: auto !important;
+    max-height: none;
+    overflow-y: auto;
+    padding: 1rem var(--icisb-space-gutter) 3rem;
+    background: var(--icisb-white);
+  }
+
+  /* The add-on's list wraps, so lines would stretch to fill the sheet. */
+  .icisb-mainbar .hfe-dropdown ul.hfe-nav-menu {
+    align-content: flex-start;
+  }
+
+  .icisb-mainbar .hfe-dropdown a.hfe-menu-item {
+    min-height: 52px;
+    padding-inline: 0;
+    font-size: var(--icisb-text-lead);
+    font-weight: 600;
+  }
+
+  .icisb-mainbar .hfe-dropdown .sub-menu a.hfe-menu-item {
+    font-size: var(--icisb-text-body);
+    font-weight: 500;
+  }
+}
+
+/* Footer */
+.icisb-footer__cols > .e-con {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.icisb-footer__cols > .e-con:first-child {
+  flex: 1.4 1 18rem;
+}
+
+.icisb-detail {
+  margin-bottom: 0;
+  color: var(--icisb-on-dark-muted);
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-footer .elementor-heading-title.icisb-footer__title,
+.icisb-footer__title .elementor-heading-title {
+  color: var(--icisb-white);
+  font-size: var(--icisb-text-caption);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.icisb-footer p {
+  margin-block: 0 0.5rem;
+  color: var(--icisb-on-dark-muted);
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-footer .hfe-nav-menu a.hfe-menu-item {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 0;
+  color: var(--icisb-on-dark-muted);
+  font-size: var(--icisb-text-caption);
+}
+
+@media (min-width: 600px) {
+  .icisb-footer ul.hfe-nav-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+  }
+}
+
+.icisb-footer .hfe-nav-menu a.hfe-menu-item:hover {
+  color: var(--icisb-white);
+}
+
+/* A kit link colour would otherwise win on the dark background. */
+body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
+  color: var(--icisb-gold-light);
+}
+
+.icisb-footer .icisb-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-footer .icisb-socials a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.icisb-logo-tile img {
+  padding: 0.75rem;
+  border-radius: var(--icisb-radius-small);
+  background: var(--icisb-white);
+}
+
+.icisb-footer__bar {
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.icisb-footer__copy,
+.icisb-footer__copy a {
+  color: var(--icisb-on-dark-muted);
+  font-size: var(--icisb-text-fine);
 }
