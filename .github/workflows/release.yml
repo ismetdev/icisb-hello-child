@@ -23,7 +23,7 @@ jobs:
       - name: Build theme zip
         run: |
           mkdir -p build/icisb-hello-child
-          for item in $(ls -A | grep -vE '^(\.git|\.github|\.gitattributes|\.gitignore|\.editorconfig|\.claude|DOCS|PLAN|CLAUDE\.md|phpcs\.xml\.dist|vendor|node_modules|build)$'); do
+          for item in $(ls -A | grep -vE '^(\.git|\.github|\.gitattributes|\.gitignore|\.editorconfig|\.claude|DOCS|PLAN|CLAUDE\.md|elementor|phpcs\.xml\.dist|vendor|node_modules|build)$'); do
             cp -r "$item" build/icisb-hello-child/
           done
           cd build

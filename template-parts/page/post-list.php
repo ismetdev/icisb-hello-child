@@ -24,10 +24,9 @@ get_header();
 		<nav class="icisb-chips" aria-label="<?php esc_attr_e( 'Categories', 'icisb-child' ); ?>">
 			<a href="<?php echo esc_url( $icisb_child_blog ); ?>"<?php echo is_home() ? ' aria-current="page"' : ''; ?>><?php esc_html_e( 'All', 'icisb-child' ); ?></a>
 			<?php
-			foreach ( array( 'news', 'activity', 'insights' ) as $icisb_child_slug ) :
-				$icisb_child_term = get_category_by_slug( $icisb_child_slug );
-
-				if ( ! $icisb_child_term ) {
+			// Every category that has posts, so new categories appear by themselves.
+			foreach ( get_categories( array( 'hide_empty' => true ) ) as $icisb_child_term ) :
+				if ( (int) get_option( 'default_category' ) === $icisb_child_term->term_id && 'uncategorized' === $icisb_child_term->slug ) {
 					continue;
 				}
 				?>

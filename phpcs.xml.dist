@@ -19,7 +19,7 @@
 
 	<!-- WordPress requires the post type name, underscore included, in this file name. -->
 	<rule ref="WordPress.Files.FileName.NotHyphenatedLowercase">
-		<exclude-pattern>/single-icisb_programme.php$</exclude-pattern>
+		<exclude-pattern>/(single|archive)-icisb_[a-z]+.php$</exclude-pattern>
 	</rule>
 
 	<rule ref="WordPress.WP.I18n">

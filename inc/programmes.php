@@ -21,40 +21,6 @@ function icisb_child_mode_labels() {
 }
 
 /**
- * Filters chosen in the address, ready for icisb_child_programmes().
- *
- * The address uses a prog_ prefix so it never clashes with WordPress query variables.
- *
- * @return array Only the filters that are set and valid: category, month, mode, type.
- */
-function icisb_child_filter_request() {
-	$filters = array();
-
-	foreach ( array( 'category', 'month', 'mode', 'type' ) as $key ) {
-		// Public, read-only filtering. No nonce, so pages stay cacheable.
-		$value = isset( $_GET[ 'prog_' . $key ] ) && is_string( $_GET[ 'prog_' . $key ] ) // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-			? sanitize_title( wp_unslash( $_GET[ 'prog_' . $key ] ) ) // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-			: '';
-
-		if ( '' === $value ) {
-			continue;
-		}
-
-		if ( 'month' === $key && ! preg_match( '/^\d{4}-(0[1-9]|1[0-2])$/', $value ) ) {
-			continue;
-		}
-
-		if ( 'mode' === $key && ! isset( icisb_child_mode_labels()[ $value ] ) ) {
-			continue;
-		}
-
-		$filters[ $key ] = $value;
-	}
-
-	return $filters;
-}
-
-/**
  * The session a card describes.
  *
  * @param array  $item  Programme item.

@@ -19,3 +19,6 @@ function icisb_child_setup() {
 	add_theme_support( 'html5', array( 'search-form', 'gallery', 'caption', 'style', 'script' ) );
 }
 add_action( 'after_setup_theme', 'icisb_child_setup' );
+
+// Archive titles read "Activity", not "Category: Activity".
+add_filter( 'get_the_archive_title_prefix', '__return_empty_string' );

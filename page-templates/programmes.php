@@ -19,7 +19,7 @@ get_header();
 		get_template_part( 'template-parts/page/content' );
 
 		if ( icisb_child_has_plugin() ) {
-			get_template_part( 'template-parts/programme/list' );
+			echo do_shortcode( '[icisb_programmes filters="1" per_page="12"]' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by the plugin.
 		} else {
 			get_template_part( 'template-parts/page/unavailable' );
 		}

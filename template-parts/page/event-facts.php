@@ -31,4 +31,7 @@ $icisb_child_facts = array_filter(
 			</div>
 		<?php endforeach; ?>
 	</dl>
+	<?php if ( ! empty( $icisb_child_event['register_url'] ) ) : ?>
+		<a class="icisb-btn icisb-btn--gold" href="<?php echo esc_url( $icisb_child_event['register_url'] ); ?>"><?php esc_html_e( 'Register', 'icisb-child' ); ?></a>
+	<?php endif; ?>
 </div>

@@ -1,0 +1,533 @@
+/**
+ * Elementor polish: makes Elementor's own widgets and the add-on's header match
+ * the theme. These are defaults only. A value set in Elementor always wins.
+ *
+ * Helper classes for the Advanced tab, CSS Classes field:
+ * icisb-reveal   fade and rise when scrolled into view (not above the fold)
+ * icisb-narrow   reading width, 980px, centred
+ * icisb-surface  soft parchment background
+ * icisb-rounded  rounded corners on an image or container
+ * icisb-card, icisb-card--lift, icisb-on-dark: see components.css
+ */
+
+/* Buttons: shape and colours come from Elementor Site Settings. */
+:root .elementor-button {
+  min-height: 44px;
+  font-family: var(--icisb-font);
+  transition: background-color 0.2s var(--icisb-ease), transform 0.2s var(--icisb-ease);
+}
+
+:root .elementor-button:active {
+  transform: scale(0.97);
+}
+
+:root .elementor-button:focus-visible {
+  outline: 2px solid var(--icisb-focus);
+  outline-offset: 2px;
+}
+
+/* Text and links */
+.elementor-widget-text-editor :where(p) {
+  margin-block: 0 1em;
+}
+
+.elementor-widget-text-editor :where(p:last-child) {
+  margin-bottom: 0;
+}
+
+/* A link inside text must not rely on colour alone. */
+.elementor-widget-text-editor a:not(.elementor-button) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.elementor-widget-icon-list .elementor-icon-list-item > a:focus-visible,
+.elementor-widget-social-icons a:focus-visible,
+.elementor-widget-image a:focus-visible {
+  outline: 2px solid var(--icisb-focus);
+  outline-offset: 2px;
+}
+
+/* Accordion, toggle and tabs: 44px tap targets and a visible focus ring. */
+.elementor-accordion .elementor-tab-title,
+.elementor-toggle .elementor-tab-title,
+.elementor-tabs .elementor-tab-title {
+  min-height: 44px;
+}
+
+.elementor-accordion .elementor-tab-title:focus-visible,
+.elementor-toggle .elementor-tab-title:focus-visible,
+.elementor-tabs .elementor-tab-title:focus-visible {
+  outline: 2px solid var(--icisb-focus);
+  outline-offset: -2px;
+}
+
+/* Helper classes */
+.icisb-narrow {
+  width: 100%;
+  max-width: 61.25rem;
+  margin-inline: auto;
+}
+
+.icisb-surface {
+  background: var(--icisb-parchment);
+}
+
+.icisb-rounded,
+.icisb-rounded img {
+  border-radius: var(--icisb-radius-card);
+}
+
+/*
+ * Header and footer built with Ultimate Addons for Elementor.
+ * The header is sticky. After the page scrolls it turns translucent with a blur.
+ * motion.js sets .icisb-scrolled, header.js sets .icisb-menu-open.
+ */
+/* The add-on sets .ehf-header #masthead to relative, so these start with body. */
+body.ehf-header #masthead {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--icisb-white);
+}
+
+body.ehf-header.admin-bar #masthead {
+  top: var(--wp-admin--admin-bar--height, 0);
+}
+
+@media (max-width: 600px) {
+  /* The admin bar scrolls away on small screens. */
+  body.ehf-header.admin-bar #masthead {
+    top: 0;
+  }
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  html.icisb-scrolled body.ehf-header #masthead {
+    background: rgba(255, 255, 255, 0.82);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+  }
+}
+
+html.icisb-scrolled body.ehf-header #masthead {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+}
+
+/* Side gutters match the page content. */
+.icisb-topbar,
+.icisb-mainbar,
+.icisb-footer {
+  --container-default-padding-left: var(--icisb-space-gutter);
+  --container-default-padding-right: var(--icisb-space-gutter);
+  --container-default-padding-top: 0px;
+  --container-default-padding-bottom: 0px;
+}
+
+/* The footer has its own vertical space. */
+.icisb-footer {
+  --container-default-padding-top: 4rem;
+  --container-default-padding-bottom: 2rem;
+}
+
+/* Nested containers keep the gutter of their parent only. */
+.icisb-footer .e-child {
+  --container-default-padding-top: 0px;
+  --container-default-padding-bottom: 0px;
+  --container-default-padding-left: 0px;
+  --container-default-padding-right: 0px;
+}
+
+/* Top bar */
+.icisb-topbar {
+  background: var(--icisb-parchment);
+}
+
+.icisb-topbar__text {
+  color: var(--icisb-muted);
+  font-size: var(--icisb-text-fine);
+}
+
+.icisb-topbar__text p {
+  margin: 0;
+  line-height: 1.25;
+}
+
+.icisb-topbar__search {
+  flex-shrink: 0;
+  margin-block: -4px;
+}
+
+.icisb-topbar__search .hfe-search-icon-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* Main bar: logo and menu */
+.icisb-mainbar .hfe-nav-menu a.hfe-menu-item {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--icisb-ink);
+  font-size: var(--icisb-text-caption);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.icisb-mainbar .hfe-nav-menu a.hfe-menu-item:hover,
+.icisb-mainbar .hfe-nav-menu .current-menu-item > a.hfe-menu-item {
+  color: var(--icisb-navy);
+}
+
+.icisb-mainbar .hfe-nav-menu .current-menu-item > a.hfe-menu-item {
+  box-shadow: inset 0 -2px 0 var(--icisb-gold);
+}
+
+.hfe-nav-menu a:focus-visible,
+.hfe-nav-menu__toggle:focus-visible,
+.hfe-has-submenu-container:focus-visible {
+  outline: 2px solid var(--icisb-focus);
+  outline-offset: -2px;
+}
+
+.icisb-mainbar .hfe-nav-menu .sub-menu {
+  min-width: 14rem;
+  padding: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: var(--icisb-radius-card);
+  background: var(--icisb-white);
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.12);
+}
+
+.icisb-mainbar .hfe-has-submenu-container {
+  cursor: pointer;
+}
+
+/* Menu button: at least 44px. It is hidden on wide screens by the add-on. */
+@media (max-width: 1024px) {
+  .icisb-mainbar .hfe-nav-menu__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+/*
+ * Phone and tablet menu: a full-height sheet under the header.
+ * !important only where the add-on sets the same values inline from its script.
+ */
+@media (max-width: 1024px) {
+  html.icisb-menu-open {
+    overflow: hidden;
+  }
+
+  html.icisb-menu-open body.ehf-header #masthead {
+    /* A blur would trap the fixed sheet inside the header. */
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: var(--icisb-white);
+  }
+
+  .icisb-mainbar .hfe-nav-menu__toggle.hfe-active-menu + .hfe-dropdown {
+    position: fixed;
+    inset: var(--icisb-sheet-top, 6.25rem) 0 0 0 !important;
+    width: auto !important;
+    max-height: none;
+    overflow-y: auto;
+    padding: 1rem var(--icisb-space-gutter) 3rem;
+    background: var(--icisb-white);
+  }
+
+  /* The add-on's list wraps, so lines would stretch to fill the sheet. */
+  .icisb-mainbar .hfe-dropdown ul.hfe-nav-menu {
+    align-content: flex-start;
+  }
+
+  .icisb-mainbar .hfe-dropdown a.hfe-menu-item {
+    min-height: 52px;
+    padding-inline: 0;
+    font-size: var(--icisb-text-lead);
+    font-weight: 600;
+  }
+
+  .icisb-mainbar .hfe-dropdown .sub-menu a.hfe-menu-item {
+    font-size: var(--icisb-text-body);
+    font-weight: 500;
+  }
+}
+
+/* Footer */
+.icisb-footer__cols > .e-con {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.icisb-footer__cols > .e-con:first-child {
+  flex: 1.4 1 18rem;
+}
+
+.icisb-footer .icisb-detail {
+  margin-bottom: 0;
+  color: var(--icisb-on-dark-muted);
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-footer .elementor-heading-title.icisb-footer__title,
+.icisb-footer__title .elementor-heading-title {
+  color: var(--icisb-white);
+  font-size: var(--icisb-text-caption);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.icisb-footer p {
+  margin-block: 0 0.5rem;
+  color: var(--icisb-on-dark-muted);
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-footer .hfe-nav-menu a.hfe-menu-item {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 0;
+  color: var(--icisb-on-dark-muted);
+  font-size: var(--icisb-text-caption);
+}
+
+@media (min-width: 600px) {
+  .icisb-footer ul.hfe-nav-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+    align-content: start;
+    align-items: start;
+  }
+}
+
+.icisb-footer .hfe-nav-menu a.hfe-menu-item:hover {
+  color: var(--icisb-white);
+}
+
+/* A kit link colour would otherwise win on the dark background. */
+body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
+  color: var(--icisb-gold-light);
+}
+
+.icisb-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-socials a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* Plugin shortcodes fill their Elementor column and keep room for the button below. */
+.elementor-widget-shortcode {
+  width: 100%;
+}
+
+.icisb-programme-list__more,
+.icisb-news-list__more {
+  margin: 1.5rem 0 0;
+}
+
+.icisb-logo-tile img {
+  padding: 0.75rem;
+  border-radius: var(--icisb-radius-small);
+  background: var(--icisb-white);
+}
+
+.icisb-footer__bar {
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.icisb-footer__copy,
+.icisb-footer__copy a {
+  color: var(--icisb-on-dark-muted);
+  font-size: var(--icisb-text-fine);
+}
+
+/* Links inside form labels stay underlined, so they do not rely on colour alone. */
+.icisb-field label a {
+  text-decoration: underline;
+}
+
+/* Kit heading colour would otherwise win on dark bands and cards. */
+.icisb-on-dark .elementor-heading-title,
+.icisb-card--navy .elementor-heading-title,
+.icisb-card--teal .elementor-heading-title,
+.icisb-card--brown .elementor-heading-title {
+  color: var(--icisb-white);
+}
+
+/* Homepage sections (built in Elementor). A band is a full-width section with page gutters. */
+.icisb-band {
+  --container-default-padding-top: var(--icisb-space-section);
+  --container-default-padding-bottom: var(--icisb-space-section);
+  --container-default-padding-left: var(--icisb-space-gutter);
+  --container-default-padding-right: var(--icisb-space-gutter);
+}
+
+.icisb-band .e-child {
+  --container-default-padding-top: 0px;
+  --container-default-padding-bottom: 0px;
+  --container-default-padding-left: 0px;
+  --container-default-padding-right: 0px;
+}
+
+.icisb-band--parchment {
+  background: var(--icisb-parchment);
+}
+
+.icisb-band--navy {
+  background: var(--icisb-navy-deep);
+  color: var(--icisb-white);
+}
+
+.icisb-hero-band {
+  --container-default-padding-top: 0px;
+  --container-default-padding-bottom: 0px;
+  --container-default-padding-left: 0px;
+  --container-default-padding-right: 0px;
+}
+
+/* Rows that wrap into columns by themselves, so no breakpoint settings are needed. */
+.icisb-band .icisb-grid > .e-con,
+.icisb-band .icisb-grid > .elementor-element {
+  flex: 1 1 var(--icisb-grid-min, 18rem);
+  min-width: 0;
+}
+
+.icisb-band .icisb-grid--wide {
+  --icisb-grid-min: 24rem;
+}
+
+.icisb-band .icisb-grid--small {
+  --icisb-grid-min: 11rem;
+}
+
+.icisb-eyebrow .elementor-heading-title {
+  color: var(--icisb-gold-ink);
+  font-size: var(--icisb-text-fine);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.icisb-on-dark .icisb-eyebrow .elementor-heading-title {
+  color: var(--icisb-gold);
+}
+
+.icisb-lede {
+  max-width: 62ch;
+}
+
+/* Cards built from containers: a photo on top, a padded body below. */
+.e-con.icisb-card {
+  gap: 0;
+  overflow: hidden;
+}
+
+.icisb-band .e-con.icisb-card__body {
+  --container-default-padding-top: 1.5rem;
+  --container-default-padding-bottom: 1.5rem;
+  --container-default-padding-left: 1.5rem;
+  --container-default-padding-right: 1.5rem;
+  gap: 0.75rem;
+}
+
+.icisb-card .elementor-widget-image img {
+  display: block;
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.icisb-card--navy .elementor-icon-list-text,
+.icisb-card--teal .elementor-icon-list-text,
+.icisb-card--brown .elementor-icon-list-text {
+  color: var(--icisb-white);
+}
+
+.icisb-points .elementor-icon-list-icon {
+  color: var(--icisb-gold);
+}
+
+.icisb-points .elementor-icon-list-item {
+  align-items: flex-start;
+}
+
+.icisb-points .elementor-icon-list-icon {
+  padding-top: 0.2rem;
+}
+
+.icisb-note {
+  font-size: var(--icisb-text-fine);
+  opacity: 0.85;
+}
+
+.icisb-pill .elementor-heading-title {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--icisb-radius-pill);
+  background: var(--icisb-gold);
+  color: var(--icisb-navy-deep);
+  font-size: var(--icisb-text-fine);
+  font-weight: 600;
+}
+
+.icisb-sectors .elementor-icon-box-wrapper {
+  align-items: center;
+  text-align: center;
+}
+
+.icisb-sectors .elementor-icon-box-title {
+  font-size: var(--icisb-text-body);
+}
+
+.icisb-highlights .elementor-icon-list-icon {
+  color: var(--icisb-gold-ink);
+}
+
+.icisb-contact-card.e-con {
+  --container-default-padding-top: 1.5rem;
+  --container-default-padding-bottom: 1.5rem;
+  --container-default-padding-left: 1.5rem;
+  --container-default-padding-right: 1.5rem;
+}
+
+.icisb-home .elementor-widget-text-editor .icisb-detail {
+  margin: 0;
+}
+
+/* Footer menu items flow into the grid in order. */
+.icisb-footer ul.hfe-nav-menu > li {
+  grid-column: auto;
+  margin: 0;
+}
+
+/* A clearfix pseudo-element would take the first grid cell. */
+.icisb-footer ul.hfe-nav-menu::before,
+.icisb-footer ul.hfe-nav-menu::after {
+  display: none;
+}
+
+/* Gold on the teal card is too dim for small text. */
+.icisb-on-dark .icisb-card .icisb-eyebrow .elementor-heading-title {
+  color: var(--icisb-gold-light);
+}

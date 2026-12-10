@@ -1,0 +1,146 @@
+{
+    "content": [
+        {
+            "id": "a950326",
+            "elType": "container",
+            "settings": {
+                "content_width": "boxed",
+                "flex_direction": "row",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "center",
+                "flex_wrap": "nowrap",
+                "min_height": {
+                    "unit": "px",
+                    "size": 36,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "",
+                    "bottom": "0",
+                    "left": "",
+                    "isLinked": false
+                },
+                "flex_gap": {
+                    "column": "16",
+                    "row": "16",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 16
+                },
+                "css_classes": "icisb-topbar"
+            },
+            "elements": [
+                {
+                    "id": "a61f247",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                        "editor": "<p>A Subsidiary of [icisb_site_detail key=\"parent_name\"]</p>",
+                        "_css_classes": "icisb-topbar__text"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "652407a",
+                    "elType": "widget",
+                    "widgetType": "hfe-search-button",
+                    "settings": {
+                        "layout": "icon",
+                        "placeholder": "Search",
+                        "_css_classes": "icisb-topbar__search"
+                    },
+                    "elements": []
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "9a3479c",
+            "elType": "container",
+            "settings": {
+                "content_width": "boxed",
+                "flex_direction": "row",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "center",
+                "flex_wrap": "nowrap",
+                "min_height": {
+                    "unit": "px",
+                    "size": 64,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "",
+                    "bottom": "0",
+                    "left": "",
+                    "isLinked": false
+                },
+                "flex_gap": {
+                    "column": "16",
+                    "row": "16",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 16
+                },
+                "css_classes": "icisb-mainbar"
+            },
+            "elements": [
+                {
+                    "id": "7c79aaf",
+                    "elType": "widget",
+                    "widgetType": "site-logo",
+                    "settings": {
+                        "site_logo_fallback": "yes",
+                        "custom_image": {
+                            "url": "http://ici-local.local/wp-content/uploads/2026/12/GROUP-LOGO_icisb-std-logo.jpg",
+                            "id": 69
+                        },
+                        "width": {
+                            "unit": "px",
+                            "size": 96
+                        },
+                        "align": "left",
+                        "link_to": "default"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "c2b1042",
+                    "elType": "widget",
+                    "widgetType": "navigation-menu",
+                    "settings": {
+                        "menu": "icisb-header",
+                        "layout": "horizontal",
+                        "navmenu_align": "right",
+                        "dropdown": "tablet",
+                        "pointer": "none",
+                        "resp_align": "right",
+                        "padding_vertical_menu_item": {
+                            "unit": "px",
+                            "size": 0
+                        },
+                        "padding_horizontal_menu_item": {
+                            "unit": "px",
+                            "size": 12
+                        },
+                        "padding_vertical_dropdown_item": {
+                            "unit": "px",
+                            "size": 10
+                        }
+                    },
+                    "elements": []
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": [
+        ""
+    ],
+    "version": "0.4",
+    "title": "ICISB Header",
+    "type": "section"
+}

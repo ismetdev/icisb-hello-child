@@ -1,0 +1,133 @@
+/* Consultancy and corporate training pages */
+.icisb-svc__hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .icisb-svc__hero-grid:has(.icisb-svc__hero-image) {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+}
+
+.icisb-svc__hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--icisb-radius-medium, 12px);
+}
+
+.icisb-svc__price {
+  margin: 1rem 0 0;
+  font-size: var(--icisb-text-h3);
+  font-weight: 700;
+  color: var(--icisb-navy);
+}
+
+.icisb-svc__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.icisb-svc__strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin: 1.5rem 0 0;
+}
+
+.icisb-svc__strip dt,
+.icisb-svc__more dt {
+  color: var(--icisb-muted);
+  font-size: var(--icisb-text-caption);
+}
+
+.icisb-svc__strip dd,
+.icisb-svc__more dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.icisb-svc__more dd {
+  font-weight: 400;
+}
+
+.icisb-svc__more > div {
+  padding-block: 0.75rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.icisb-svc__section {
+  padding-block: var(--icisb-space-section);
+}
+
+.icisb-svc__section.icisb-wrap {
+  padding-inline: var(--icisb-space-gutter);
+}
+
+.icisb-svc__section--tint {
+  background: var(--icisb-parchment);
+}
+
+.icisb-svc__section > h2,
+.icisb-svc__section .icisb-wrap > h2 {
+  margin-top: 0;
+}
+
+.icisb-svc__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-svc__grid .icisb-card h3 {
+  margin-top: 0;
+}
+
+.icisb-svc__faq details {
+  margin-bottom: 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: var(--icisb-radius-small, 8px);
+  background: var(--icisb-white);
+}
+
+.icisb-svc__faq summary {
+  min-height: 44px;
+  padding: 0.875rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.icisb-svc__faq details p {
+  margin: 0;
+  padding: 0 1rem 1rem;
+}
+
+.icisb-svc__closing {
+  padding-block: var(--icisb-space-section);
+  text-align: center;
+}
+
+.icisb-svc__closing .icisb-wrap > h2 {
+  margin-top: 0;
+}
+
+.icisb-services .icisb-service__price {
+  font-weight: 700;
+  color: var(--icisb-navy);
+}
+
+.icisb-svc__closing h2 {
+  color: var(--icisb-white);
+}
+
+body .icisb-svc .icisb-svc__closing.icisb-on-dark a.icisb-btn--gold {
+  color: var(--icisb-navy-deep);
+}

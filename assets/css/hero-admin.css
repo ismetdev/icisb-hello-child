@@ -1,0 +1,7 @@
+.icisb-hero-admin__slide { max-width: 46rem; margin: 0 0 1rem; padding: 0.5rem 1rem 1rem; border: 1px solid #c3c4c7; background: #fff; }
+.icisb-hero-admin__slide legend { padding: 0 0.5rem; font-weight: 600; }
+.icisb-hero-admin__handle { margin-right: 0.5rem; cursor: grab; color: #787c82; letter-spacing: -2px; }
+.icisb-hero-admin__field { display: block; margin: 0.75rem 0; }
+.icisb-hero-admin__label { display: block; margin-bottom: 0.25rem; font-weight: 500; }
+.icisb-hero-admin__preview img { display: block; margin-bottom: 0.5rem; }
+.icisb-hero-admin__warn { display: block; color: #8a4b00; }

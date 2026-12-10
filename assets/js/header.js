@@ -1,152 +1,118 @@
 /**
- * Header: mobile sheet, dropdowns, search bar and scroll state.
+ * Mobile menu sheet. The Ultimate Addons menu button opens a dropdown. This adds
+ * what a full-height sheet needs: Escape closes it, Tab stays inside it, the page
+ * behind does not scroll, and focus returns to the button.
  */
 (function () {
   'use strict';
 
-  var header = document.querySelector('.icisb-header');
+  var root = document.documentElement;
+  var text = window.icisbChildHeader || {};
 
-  if (!header) {
+  // Names for landmarks and the search box, which the add-on leaves unnamed.
+  document.querySelectorAll('nav[class*="hfe-nav-menu__layout"]').forEach(function (nav) {
+    if (!nav.hasAttribute('aria-label')) {
+      nav.setAttribute('aria-label', nav.closest('.icisb-footer') ? text.footerMenu : text.mainMenu);
+    }
+  });
+
+  document.querySelectorAll('.hfe-search-button-wrapper').forEach(function (form) {
+    var input = form.querySelector('input[type="search"]');
+
+    form.setAttribute('aria-label', text.siteSearch);
+
+    if (input) {
+      input.setAttribute('aria-label', text.search);
+    }
+  });
+
+  // The add-on wraps a link in a button, which is invalid. The button is the one
+  // control, so the parent text stops being a link. The first sub-menu link goes
+  // to the parent page.
+  function plainText(link) {
+    link.removeAttribute('href');
+    link.setAttribute('role', 'presentation');
+    link.removeAttribute('aria-haspopup');
+    link.removeAttribute('aria-expanded');
+  }
+
+  // The add-on adds ARIA to this text each time the sub-menu opens. The button holds the state.
+  var plainObserver = new MutationObserver(function (records) {
+    records.forEach(function (record) {
+      plainText(record.target);
+    });
+  });
+
+  document.querySelectorAll('.hfe-has-submenu-container > a').forEach(function (link) {
+    plainText(link);
+    plainObserver.observe(link, { attributes: true, attributeFilter: ['href', 'aria-haspopup', 'aria-expanded'] });
+  });
+
+  var toggle = document.querySelector('.icisb-mainbar .hfe-nav-menu__toggle');
+  var header = document.getElementById('masthead');
+
+  if (!toggle || !header) {
     return;
   }
 
-  var menuButton = header.querySelector('.icisb-header__menu-toggle');
-  var panel = header.querySelector('.icisb-header__panel');
-  var searchButton = header.querySelector('.icisb-header__search-toggle');
-  var searchBar = header.querySelector('.icisb-header__searchbar');
-  var wide = window.matchMedia('(min-width: 1320px)');
+  var focusable = 'a[href], button, [role="button"][tabindex="0"], input, [tabindex="0"]';
 
-  function isOpen(button) {
-    return button.getAttribute('aria-expanded') === 'true';
+  function isOpen() {
+    return toggle.classList.contains('hfe-active-menu');
   }
 
-  /* Everything outside the header is unreachable while the sheet is open. */
-  function setBackground(inert) {
-    var others = Array.prototype.filter.call(document.body.children, function (el) {
-      return el !== header && el.id !== 'wpadminbar' && el.tagName !== 'SCRIPT';
-    });
+  function items() {
+    var panel = toggle.nextElementSibling;
+    var list = [toggle];
 
-    others.concat(header.querySelector('.icisb-brand')).forEach(function (el) {
-      el.inert = inert;
-    });
+    if (panel) {
+      panel.querySelectorAll(focusable).forEach(function (el) {
+        if (el.offsetParent !== null) {
+          list.push(el);
+        }
+      });
+    }
+
+    return list;
   }
 
-  function setMenu(open) {
-    menuButton.setAttribute('aria-expanded', String(open));
-    panel.classList.toggle('is-open', open);
-    document.documentElement.classList.toggle('icisb-menu-open', open);
-    setBackground(open);
-  }
+  function sync() {
+    var open = isOpen() && window.matchMedia('(max-width: 1024px)').matches;
 
-  function setSearch(open) {
-    searchButton.setAttribute('aria-expanded', String(open));
-    searchBar.classList.toggle('is-open', open);
+    root.classList.toggle('icisb-menu-open', open);
 
     if (open) {
-      searchBar.querySelector('input').focus();
+      root.style.setProperty('--icisb-sheet-top', Math.round(header.getBoundingClientRect().bottom) + 'px');
     }
   }
 
-  function setSubmenu(button, open) {
-    button.setAttribute('aria-expanded', String(open));
-    button.parentElement.classList.toggle('is-open', open);
-  }
-
-  function closeSubmenus(except) {
-    header.querySelectorAll('.icisb-menu__toggle[aria-expanded="true"]').forEach(function (button) {
-      if (button !== except) {
-        setSubmenu(button, false);
-      }
-    });
-  }
-
-  /* Keep Tab inside the close button and the sheet. */
-  function trapFocus(event) {
-    var items = [menuButton].concat(
-      Array.prototype.filter.call(panel.querySelectorAll('a[href], button, input'), function (el) {
-        return el.getClientRects().length > 0;
-      })
-    );
-    var first = items[0];
-    var last = items[items.length - 1];
-
-    if (event.shiftKey && document.activeElement === first) {
-      event.preventDefault();
-      last.focus();
-    } else if (!event.shiftKey && document.activeElement === last) {
-      event.preventDefault();
-      first.focus();
-    }
-  }
-
-  menuButton.addEventListener('click', function () {
-    setMenu(!isOpen(menuButton));
-  });
-
-  searchButton.addEventListener('click', function () {
-    closeSubmenus();
-    setSearch(!isOpen(searchButton));
-  });
-
-  header.addEventListener('click', function (event) {
-    var toggle = event.target.closest('.icisb-menu__toggle');
-
-    if (toggle) {
-      closeSubmenus(toggle);
-      setSubmenu(toggle, !isOpen(toggle));
-    } else if (isOpen(menuButton) && event.target.closest('a[href]')) {
-      setMenu(false);
-    }
-  });
-
-  document.addEventListener('click', function (event) {
-    if (!header.contains(event.target)) {
-      closeSubmenus();
-    }
-  });
-
-  header.addEventListener('focusout', function (event) {
-    var item = event.target.closest('.icisb-menu li.is-open');
-
-    if (item && !item.contains(event.relatedTarget)) {
-      setSubmenu(item.querySelector('.icisb-menu__toggle'), false);
-    }
-  });
+  new MutationObserver(sync).observe(toggle, { attributes: true, attributeFilter: ['class'] });
+  window.addEventListener('resize', sync);
 
   document.addEventListener('keydown', function (event) {
-    if (event.key === 'Tab' && isOpen(menuButton)) {
-      trapFocus(event);
+    if (!root.classList.contains('icisb-menu-open')) {
       return;
     }
 
-    if (event.key !== 'Escape') {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      toggle.click();
+      toggle.focus();
       return;
     }
 
-    var submenu = header.querySelector('.icisb-menu__toggle[aria-expanded="true"]');
+    if (event.key === 'Tab') {
+      var list = items();
+      var first = list[0];
+      var last = list[list.length - 1];
 
-    if (isOpen(menuButton)) {
-      setMenu(false);
-      menuButton.focus();
-    } else if (submenu) {
-      setSubmenu(submenu, false);
-      submenu.focus();
-    } else if (isOpen(searchButton)) {
-      setSearch(false);
-      searchButton.focus();
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
     }
   });
-
-  wide.addEventListener('change', function () {
-    setMenu(false);
-    setSearch(false);
-    closeSubmenus();
-  });
-
-  function onScroll() {
-    header.classList.toggle('is-scrolled', window.scrollY > 8);
-  }
-
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
 })();
