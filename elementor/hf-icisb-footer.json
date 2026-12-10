@@ -1,0 +1,274 @@
+{
+    "content": [
+        {
+            "id": "20c4fd1",
+            "elType": "container",
+            "settings": {
+                "flex_gap": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 32
+                },
+                "content_width": "boxed",
+                "flex_direction": "column",
+                "background_background": "classic",
+                "background_color": "#08182F",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "",
+                    "bottom": "32",
+                    "left": "",
+                    "isLinked": false
+                },
+                "css_classes": "icisb-on-dark icisb-footer"
+            },
+            "elements": [
+                {
+                    "id": "9e7b358",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_justify_content": "space-between",
+                        "flex_gap": {
+                            "column": "32",
+                            "row": "32",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 32
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "",
+                            "bottom": "0",
+                            "left": "",
+                            "isLinked": false
+                        },
+                        "css_classes": "icisb-footer__cols"
+                    },
+                    "elements": [
+                        {
+                            "id": "6f491a2",
+                            "elType": "container",
+                            "settings": {
+                                "flex_direction": "column",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "",
+                                    "bottom": "0",
+                                    "left": "",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "a404e4b",
+                                    "elType": "widget",
+                                    "widgetType": "image",
+                                    "settings": {
+                                        "image": {
+                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/GROUP-LOGO_V-STD-CONSULTANCY.jpg",
+                                            "id": 192
+                                        },
+                                        "image_size": "full",
+                                        "align": "left",
+                                        "width": {
+                                            "unit": "px",
+                                            "size": 96
+                                        },
+                                        "_css_classes": "icisb-logo-tile"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "9c9c1bc",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "settings": {
+                                        "editor": "<p>Bridging Academia and Industry to Transform Insight into Sustainable Impact</p>"
+                                    },
+                                    "elements": []
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "6122680",
+                            "elType": "container",
+                            "settings": {
+                                "flex_direction": "column",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "",
+                                    "bottom": "0",
+                                    "left": "",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "f721507",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "settings": {
+                                        "title": "Quick links",
+                                        "header_size": "h2",
+                                        "_css_classes": "icisb-footer__title"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "52f5444",
+                                    "elType": "widget",
+                                    "widgetType": "navigation-menu",
+                                    "settings": {
+                                        "menu": "icisb-footer",
+                                        "layout": "vertical",
+                                        "dropdown": "none",
+                                        "pointer": "none",
+                                        "padding_horizontal_menu_item": {
+                                            "unit": "px",
+                                            "size": 0
+                                        },
+                                        "padding_vertical_menu_item": {
+                                            "unit": "px",
+                                            "size": 0
+                                        }
+                                    },
+                                    "elements": []
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "b408b2a",
+                            "elType": "container",
+                            "settings": {
+                                "flex_direction": "column",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "",
+                                    "bottom": "0",
+                                    "left": "",
+                                    "isLinked": false
+                                },
+                                "flex_gap": {
+                                    "column": "4",
+                                    "row": "4",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 4
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "c3b721c",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "settings": {
+                                        "title": "Contact",
+                                        "header_size": "h2",
+                                        "_css_classes": "icisb-footer__title"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "e85f73f",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "settings": {
+                                        "editor": "<div class=\"icisb-detail\">[icisb_site_detail key=\"email_general\" link=\"1\"]</div>"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "68a5578",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "settings": {
+                                        "editor": "<div class=\"icisb-detail\">[icisb_site_detail key=\"phone_office\" link=\"1\"]</div>"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "545de7f",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "settings": {
+                                        "editor": "<div class=\"icisb-detail\">[icisb_site_detail key=\"address\"]</div>"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "2dfddaf",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "settings": {
+                                        "editor": "<div class=\"icisb-detail\">[icisb_site_detail key=\"office_hours\"]</div>"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "953ccd3",
+                                    "elType": "widget",
+                                    "widgetType": "shortcode",
+                                    "settings": {
+                                        "shortcode": "[icisb_socials]"
+                                    },
+                                    "elements": []
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "f0eb1b1",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "",
+                            "bottom": "0",
+                            "left": "",
+                            "isLinked": false
+                        },
+                        "css_classes": "icisb-footer__bar"
+                    },
+                    "elements": [
+                        {
+                            "id": "0f632d9",
+                            "elType": "widget",
+                            "widgetType": "copyright",
+                            "settings": {
+                                "shortcode": "Copyright \u00a9 [hfe_current_year] [icisb_site_detail key=\"company_name\"]",
+                                "align": "left",
+                                "_css_classes": "icisb-footer__copy"
+                            },
+                            "elements": []
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": [
+        ""
+    ],
+    "version": "0.4",
+    "title": "ICISB Footer",
+    "type": "section"
+}

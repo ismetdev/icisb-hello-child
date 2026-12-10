@@ -31,6 +31,7 @@
   // to the parent page.
   function plainText(link) {
     link.removeAttribute('href');
+    link.setAttribute('role', 'presentation');
     link.removeAttribute('aria-haspopup');
     link.removeAttribute('aria-expanded');
   }

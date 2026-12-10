@@ -1,0 +1,1521 @@
+{
+    "content": [
+        {
+            "id": "6f1dd5d",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                },
+                "css_classes": "icisb-hero-band"
+            },
+            "elements": [
+                {
+                    "id": "3b25fec",
+                    "elType": "widget",
+                    "settings": {
+                        "shortcode": "[icisb_hero_slider]"
+                    },
+                    "elements": [],
+                    "widgetType": "shortcode"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "e5228e8",
+            "elType": "container",
+            "settings": {
+                "content_width": "boxed",
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 32
+                },
+                "css_classes": "icisb-band ",
+                "_element_id": "about"
+            },
+            "elements": [
+                {
+                    "id": "172cdef",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_gap": {
+                            "column": "24",
+                            "row": "24",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 24
+                        },
+                        "css_classes": "icisb-grid icisb-grid--wide"
+                    },
+                    "elements": [
+                        {
+                            "id": "c2c1bbe",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "16",
+                                    "row": "16",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 16
+                                },
+                                "css_classes": "icisb-reveal"
+                            },
+                            "elements": [
+                                {
+                                    "id": "9fbd160",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "image": {
+                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/home-about.webp",
+                                            "id": 584
+                                        },
+                                        "image_size": "large",
+                                        "_css_classes": "icisb-rounded"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "image"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "e8e3ee6",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "16",
+                                    "row": "16",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 16
+                                },
+                                "css_classes": "icisb-reveal"
+                            },
+                            "elements": [
+                                {
+                                    "id": "968fc34",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "About Us",
+                                        "header_size": "p",
+                                        "_css_classes": "icisb-eyebrow"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "01392d0",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Bridging Expertise with Opportunities",
+                                        "header_size": "h2"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "720061f",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<p>At IIUM Consultancy and Innovation Sdn. Bhd., we believe that knowledge creates opportunities, expertise drives transformation, and collaboration builds sustainable success. Through our consultancy services, professional training programmes, and strategic partnerships, we provide practical and impactful solutions to meet the evolving needs of organisations across various industries.</p>",
+                                        "_css_classes": "icisb-lede"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                },
+                                {
+                                    "id": "32d6738",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "text": "Learn More About Us",
+                                        "link": {
+                                            "url": "/about/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "button"
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "b08922d",
+                    "elType": "widget",
+                    "settings": {
+                        "icon_list": [
+                            {
+                                "_id": "4901e4f",
+                                "text": "A subsidiary of IIUM Holdings Sdn. Bhd.",
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                }
+                            },
+                            {
+                                "_id": "05a637d",
+                                "text": "Connecting academic expertise with industry needs",
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                }
+                            },
+                            {
+                                "_id": "53ae92e",
+                                "text": "Delivering impactful solutions",
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                }
+                            },
+                            {
+                                "_id": "77c3a71",
+                                "text": "Supporting organisational excellence",
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                }
+                            }
+                        ],
+                        "_css_classes": "icisb-highlights icisb-reveal"
+                    },
+                    "elements": [],
+                    "widgetType": "icon-list"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "f5ea839",
+            "elType": "container",
+            "settings": {
+                "content_width": "boxed",
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 32
+                },
+                "css_classes": "icisb-band icisb-band--navy icisb-on-dark",
+                "_element_id": "services"
+            },
+            "elements": [
+                {
+                    "id": "e033260",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Our Core Services",
+                        "header_size": "p",
+                        "_css_classes": "icisb-eyebrow"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "73c9aae",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Three Strategic Pillars for a Greater Impact",
+                        "header_size": "h2"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "b21bbb9",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_gap": {
+                            "column": "24",
+                            "row": "24",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 24
+                        },
+                        "css_classes": "icisb-grid"
+                    },
+                    "elements": [
+                        {
+                            "id": "963c41c",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "css_classes": "icisb-card icisb-card--navy icisb-reveal"
+                            },
+                            "elements": [
+                                {
+                                    "id": "e3e1524",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "image": {
+                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/service-consultancy.webp",
+                                            "id": 775
+                                        },
+                                        "image_size": "large"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "image"
+                                },
+                                {
+                                    "id": "d121583",
+                                    "elType": "container",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_direction": "column",
+                                        "flex_gap": {
+                                            "column": "12",
+                                            "row": "12",
+                                            "isLinked": true,
+                                            "unit": "px",
+                                            "size": 12
+                                        },
+                                        "css_classes": "icisb-card__body"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "afc4343",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "01  Consultancy Services",
+                                                "header_size": "h3"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "c70f1af",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "Expert Insights. Strategic Solutions.",
+                                                "header_size": "p",
+                                                "_css_classes": "icisb-eyebrow"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "62b49c3",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "editor": "<p>We provide strategic consultancy and advisory services that help organisations address challenges, enhance operational excellence, and achieve sustainable growth.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": [],
+                                            "widgetType": "text-editor"
+                                        },
+                                        {
+                                            "id": "2d0e1b0",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "icon_list": [
+                                                    {
+                                                        "_id": "6a9e4cf",
+                                                        "text": "Management and Strategic Consultancy",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "e4fa7a3",
+                                                        "text": "Organisational Development",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "889b8a1",
+                                                        "text": "Business Process Improvement",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "4a1a326",
+                                                        "text": "Research-Based Advisory",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "2b62a57",
+                                                        "text": "Governance and Institutional Development",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "58cc3f8",
+                                                        "text": "Project Management and Technical Advisory",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "4ba8e9d",
+                                                        "text": "Industry-Specific Consultancy Solutions",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    }
+                                                ],
+                                                "_css_classes": "icisb-points"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "icon-list"
+                                        },
+                                        {
+                                            "id": "f481daa",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "text": "Explore<span class=\"screen-reader-text\"> consultancy services</span>",
+                                                "link": {
+                                                    "url": "/consultancy-projects/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "align": "left"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "button"
+                                        }
+                                    ],
+                                    "isInner": true
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "36a697c",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "css_classes": "icisb-card icisb-card--teal icisb-reveal"
+                            },
+                            "elements": [
+                                {
+                                    "id": "3f5e92d",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "image": {
+                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/service-academic.webp",
+                                            "id": 776
+                                        },
+                                        "image_size": "large"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "image"
+                                },
+                                {
+                                    "id": "c3b1f76",
+                                    "elType": "container",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_direction": "column",
+                                        "flex_gap": {
+                                            "column": "12",
+                                            "row": "12",
+                                            "isLinked": true,
+                                            "unit": "px",
+                                            "size": 12
+                                        },
+                                        "css_classes": "icisb-card__body"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "f5ca0c9",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "HRD Corp Claimable Training",
+                                                "header_size": "p",
+                                                "_css_classes": "icisb-pill"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "14101c3",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "02  Academic & Professional Development",
+                                                "header_size": "h3"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "b941163",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "Developing Skills. Transforming Professionals.",
+                                                "header_size": "p",
+                                                "_css_classes": "icisb-eyebrow"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "bcac1d0",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "editor": "<p>We deliver practical, industry-relevant training programmes designed to enhance workforce capability, organisational productivity, and professional competencies.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": [],
+                                            "widgetType": "text-editor"
+                                        },
+                                        {
+                                            "id": "36236be",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "icon_list": [
+                                                    {
+                                                        "_id": "385ece3",
+                                                        "text": "Digital Skills and Microsoft Office",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "bc35831",
+                                                        "text": "Artificial Intelligence and Digital Transformation",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "640279f",
+                                                        "text": "Leadership and Management Development",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "4373552",
+                                                        "text": "Human Resource Management",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "3b38c8e",
+                                                        "text": "Communication and Soft Skills",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "209aa39",
+                                                        "text": "Facility Management",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "270e37c",
+                                                        "text": "Occupational Safety and Health",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "2b173e1",
+                                                        "text": "Cybersecurity and Technology",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "9c57870",
+                                                        "text": "Customised In-House Corporate Training",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    }
+                                                ],
+                                                "_css_classes": "icisb-points"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "icon-list"
+                                        },
+                                        {
+                                            "id": "1da50d0",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "editor": "<p>Eligible programmes may be claimable, subject to applicable requirements and approval.</p>",
+                                                "_css_classes": "icisb-note"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "text-editor"
+                                        },
+                                        {
+                                            "id": "8d47443",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "text": "Explore<span class=\"screen-reader-text\"> training programmes</span>",
+                                                "link": {
+                                                    "url": "/programmes/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "align": "left"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "button"
+                                        }
+                                    ],
+                                    "isInner": true
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "79ab33e",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "css_classes": "icisb-card icisb-card--brown icisb-reveal"
+                            },
+                            "elements": [
+                                {
+                                    "id": "2bd87e2",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "image": {
+                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/service-innovation.webp",
+                                            "id": 777
+                                        },
+                                        "image_size": "large"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "image"
+                                },
+                                {
+                                    "id": "7a04d7e",
+                                    "elType": "container",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_direction": "column",
+                                        "flex_gap": {
+                                            "column": "12",
+                                            "row": "12",
+                                            "isLinked": true,
+                                            "unit": "px",
+                                            "size": 12
+                                        },
+                                        "css_classes": "icisb-card__body"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "c45bd4a",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "03  Innovation & Strategic Collaboration",
+                                                "header_size": "h3"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "f76e908",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "Connecting Ideas. Creating Impact.",
+                                                "header_size": "p",
+                                                "_css_classes": "icisb-eyebrow"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "e7c17c2",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "editor": "<p>We promote innovation, knowledge transfer, academic-industry partnerships, and collaborative solutions.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": [],
+                                            "widgetType": "text-editor"
+                                        },
+                                        {
+                                            "id": "d78d5d3",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "icon_list": [
+                                                    {
+                                                        "_id": "421d16b",
+                                                        "text": "University\u2013Industry Collaboration",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "11cef97",
+                                                        "text": "Innovation and Knowledge Transfer",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "29c1e3b",
+                                                        "text": "Applied Research Collaboration",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "7a962d1",
+                                                        "text": "Strategic Institutional Partnerships",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "60ae61d",
+                                                        "text": "Industry Engagement",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "78cfdc9",
+                                                        "text": "Collaborative Development Initiatives",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    }
+                                                ],
+                                                "_css_classes": "icisb-points"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "icon-list"
+                                        },
+                                        {
+                                            "id": "bbd34ad",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "text": "Explore<span class=\"screen-reader-text\"> collaboration opportunities</span>",
+                                                "link": {
+                                                    "url": "#contact",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "align": "left"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "button"
+                                        }
+                                    ],
+                                    "isInner": true
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "29e1cbb",
+            "elType": "container",
+            "settings": {
+                "content_width": "boxed",
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 32
+                },
+                "css_classes": "icisb-band ",
+                "_element_id": "training"
+            },
+            "elements": [
+                {
+                    "id": "6d35448",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Featured Training Programmes",
+                        "header_size": "p",
+                        "_css_classes": "icisb-eyebrow"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "7920917",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Upskill Today. Lead Tomorrow.",
+                        "header_size": "h2"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "e307eb9",
+                    "elType": "widget",
+                    "settings": {
+                        "editor": "<p>Discover industry-relevant training programmes designed to strengthen professional competencies and prepare your workforce for tomorrow\u2019s challenges.</p>",
+                        "_css_classes": "icisb-lede"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                },
+                {
+                    "id": "f703667",
+                    "elType": "widget",
+                    "settings": {
+                        "shortcode": "[icisb_programmes featured=\"1\" filters=\"1\" view_all=\"1\"]"
+                    },
+                    "elements": [],
+                    "widgetType": "shortcode"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "4f706fe",
+            "elType": "container",
+            "settings": {
+                "content_width": "boxed",
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 32
+                },
+                "css_classes": "icisb-band icisb-band--parchment"
+            },
+            "elements": [
+                {
+                    "id": "ab1ed4f",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Why Choose ICISB?",
+                        "header_size": "p",
+                        "_css_classes": "icisb-eyebrow"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "99d12cb",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Why Partner With Us?",
+                        "header_size": "h2"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "a931b13",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_gap": {
+                            "column": "24",
+                            "row": "24",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 24
+                        },
+                        "css_classes": "icisb-grid icisb-grid--wide"
+                    },
+                    "elements": [
+                        {
+                            "id": "3b3be6e",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "row",
+                                "flex_wrap": "wrap",
+                                "flex_gap": {
+                                    "column": "24",
+                                    "row": "24",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 24
+                                },
+                                "css_classes": "icisb-grid icisb-grid--small"
+                            },
+                            "elements": [
+                                {
+                                    "id": "8778753",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "fas fa-users",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_text": "Academic and Professional Expertise",
+                                        "description_text": "Connecting organisations with relevant academic and industry expertise.",
+                                        "title_size": "h3",
+                                        "position": "top",
+                                        "_css_classes": "icisb-reveal"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "icon-box"
+                                },
+                                {
+                                    "id": "8b3eea7",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "fas fa-bullseye",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_text": "Industry-Relevant Solutions",
+                                        "description_text": "Addressing practical organisational needs through targeted services.",
+                                        "title_size": "h3",
+                                        "position": "top",
+                                        "_css_classes": "icisb-reveal"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "icon-box"
+                                },
+                                {
+                                    "id": "edc498f",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "fas fa-graduation-cap",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_text": "Customised Training Programmes",
+                                        "description_text": "Flexible professional development solutions tailored to business objectives.",
+                                        "title_size": "h3",
+                                        "position": "top",
+                                        "_css_classes": "icisb-reveal"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "icon-box"
+                                },
+                                {
+                                    "id": "80989a4",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "fas fa-link",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_text": "Strategic Industry Collaboration",
+                                        "description_text": "Encouraging partnerships between academia, industry, and institutions.",
+                                        "title_size": "h3",
+                                        "position": "top",
+                                        "_css_classes": "icisb-reveal"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "icon-box"
+                                },
+                                {
+                                    "id": "5ad01dc",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "fas fa-award",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_text": "Commitment to Quality",
+                                        "description_text": "Prioritising professionalism, service delivery, and measurable value.",
+                                        "title_size": "h3",
+                                        "position": "top",
+                                        "_css_classes": "icisb-reveal"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "icon-box"
+                                },
+                                {
+                                    "id": "b717f49",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "fas fa-lightbulb",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_text": "Continuous Innovation",
+                                        "description_text": "Supporting organisations in adapting to emerging challenges and opportunities.",
+                                        "title_size": "h3",
+                                        "position": "top",
+                                        "_css_classes": "icisb-reveal"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "icon-box"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "534f6da",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "css_classes": "icisb-card icisb-reveal"
+                            },
+                            "elements": [
+                                {
+                                    "id": "e380a5c",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "image": {
+                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/home-corporate.webp",
+                                            "id": 583
+                                        },
+                                        "image_size": "large"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "image"
+                                },
+                                {
+                                    "id": "26b2885",
+                                    "elType": "container",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_direction": "column",
+                                        "flex_gap": {
+                                            "column": "12",
+                                            "row": "12",
+                                            "isLinked": true,
+                                            "unit": "px",
+                                            "size": 12
+                                        },
+                                        "css_classes": "icisb-card__body"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "d9041af",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "Corporate and In-House Training",
+                                                "header_size": "p",
+                                                "_css_classes": "icisb-eyebrow"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "6425577",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "Tailored Training Solutions for Your Organisation",
+                                                "header_size": "h3"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "6b71734",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "editor": "<p>Our customised in-house training programmes are designed to address specific workforce challenges, strengthen employee capabilities, and support organisational performance objectives.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": [],
+                                            "widgetType": "text-editor"
+                                        },
+                                        {
+                                            "id": "ab15d08",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "icon_list": [
+                                                    {
+                                                        "_id": "54c03ab",
+                                                        "text": "Customisable Course Content",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "9502495",
+                                                        "text": "Flexible Training Delivery",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "0d971f9",
+                                                        "text": "Experienced Trainers and Subject Matter Experts",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "0efc211",
+                                                        "text": "Corporate Group Training",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "05d4024",
+                                                        "text": "Practical and Interactive Learning",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    },
+                                                    {
+                                                        "_id": "b93721c",
+                                                        "text": "Training Needs Consultation",
+                                                        "selected_icon": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        }
+                                                    }
+                                                ],
+                                                "_css_classes": "icisb-highlights"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "icon-list"
+                                        },
+                                        {
+                                            "id": "92bfa90",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "text": "Request a Corporate Training Proposal",
+                                                "link": {
+                                                    "url": "/corporate-training/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "align": "left"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "button"
+                                        }
+                                    ],
+                                    "isInner": true
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "d08f434",
+            "elType": "container",
+            "settings": {
+                "content_width": "boxed",
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 32
+                },
+                "css_classes": "icisb-band "
+            },
+            "elements": [
+                {
+                    "id": "9a06432",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Our Clients and Strategic Partners",
+                        "header_size": "p",
+                        "_css_classes": "icisb-eyebrow"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "c0c1398",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Building Partnerships. Creating Lasting Impact.",
+                        "header_size": "h2"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "06c8b38",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_gap": {
+                            "column": "24",
+                            "row": "24",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 24
+                        },
+                        "css_classes": "icisb-grid icisb-grid--small"
+                    },
+                    "elements": [
+                        {
+                            "id": "7976a8a",
+                            "elType": "widget",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-building",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Government Agencies",
+                                "title_size": "h3",
+                                "description_text": "",
+                                "position": "top",
+                                "_css_classes": "icisb-sectors icisb-reveal"
+                            },
+                            "elements": [],
+                            "widgetType": "icon-box"
+                        },
+                        {
+                            "id": "214f88e",
+                            "elType": "widget",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-university",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Universities",
+                                "title_size": "h3",
+                                "description_text": "",
+                                "position": "top",
+                                "_css_classes": "icisb-sectors icisb-reveal"
+                            },
+                            "elements": [],
+                            "widgetType": "icon-box"
+                        },
+                        {
+                            "id": "b4bd1e2",
+                            "elType": "widget",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-briefcase",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Corporate Organisations",
+                                "title_size": "h3",
+                                "description_text": "",
+                                "position": "top",
+                                "_css_classes": "icisb-sectors icisb-reveal"
+                            },
+                            "elements": [],
+                            "widgetType": "icon-box"
+                        },
+                        {
+                            "id": "f449af0",
+                            "elType": "widget",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-handshake",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Industry Partners",
+                                "title_size": "h3",
+                                "description_text": "",
+                                "position": "top",
+                                "_css_classes": "icisb-sectors icisb-reveal"
+                            },
+                            "elements": [],
+                            "widgetType": "icon-box"
+                        },
+                        {
+                            "id": "f3d6ff0",
+                            "elType": "widget",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-users",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "NGOs / Institutions",
+                                "title_size": "h3",
+                                "description_text": "",
+                                "position": "top",
+                                "_css_classes": "icisb-sectors icisb-reveal"
+                            },
+                            "elements": [],
+                            "widgetType": "icon-box"
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "6898545",
+            "elType": "container",
+            "settings": {
+                "content_width": "boxed",
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 32
+                },
+                "css_classes": "icisb-band icisb-band--parchment"
+            },
+            "elements": [
+                {
+                    "id": "c93f567",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "News & Events",
+                        "header_size": "p",
+                        "_css_classes": "icisb-eyebrow"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "e4ae24b",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Latest Updates",
+                        "header_size": "h2"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "470bb17",
+                    "elType": "widget",
+                    "settings": {
+                        "shortcode": "[icisb_news limit=\"3\" view_all=\"1\"]"
+                    },
+                    "elements": [],
+                    "widgetType": "shortcode"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "bbf1c49",
+            "elType": "container",
+            "settings": {
+                "content_width": "boxed",
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 32
+                },
+                "css_classes": "icisb-band ",
+                "_element_id": "contact"
+            },
+            "elements": [
+                {
+                    "id": "19b4e25",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_gap": {
+                            "column": "24",
+                            "row": "24",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 24
+                        },
+                        "css_classes": "icisb-grid icisb-grid--wide"
+                    },
+                    "elements": [
+                        {
+                            "id": "861e091",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "16",
+                                    "row": "16",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 16
+                                },
+                                "css_classes": "icisb-reveal"
+                            },
+                            "elements": [
+                                {
+                                    "id": "5d7a593",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Contact Us",
+                                        "header_size": "p",
+                                        "_css_classes": "icisb-eyebrow"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "961c5de",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Get in Touch With Us",
+                                        "header_size": "h2"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "064cd95",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<p>We welcome enquiries from organisations, institutions, and individuals seeking consultancy, training, and collaborative opportunities.</p>",
+                                        "_css_classes": "icisb-lede"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                },
+                                {
+                                    "id": "c0f7dc8",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<div class=\"icisb-detail icisb-detail--page\">[icisb_site_detail key=\"company_name\" link=\"0\"]</div>"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                },
+                                {
+                                    "id": "5c5da3a",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<div class=\"icisb-detail icisb-detail--page\">[icisb_site_detail key=\"address\" link=\"0\"]</div>"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                },
+                                {
+                                    "id": "91d35f4",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<div class=\"icisb-detail icisb-detail--page\">[icisb_site_detail key=\"phone_office\" link=\"1\"]</div>"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                },
+                                {
+                                    "id": "dd72b45",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<div class=\"icisb-detail icisb-detail--page\">[icisb_site_detail key=\"email_general\" link=\"1\"]</div>"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                },
+                                {
+                                    "id": "1b582d5",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<div class=\"icisb-detail icisb-detail--page\">[icisb_site_detail key=\"office_hours\" link=\"0\"]</div>"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "475f05e",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "css_classes": "icisb-card icisb-contact-card icisb-reveal"
+                            },
+                            "elements": [
+                                {
+                                    "id": "d88ca8d",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "shortcode": "[icisb_form form=\"general\"]"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "shortcode"
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Home",
+    "type": "page"
+}
