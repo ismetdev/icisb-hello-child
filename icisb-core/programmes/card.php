@@ -14,7 +14,7 @@ $icisb_child_modes   = array_intersect_key( icisb_programme_modes(), array_flip(
 $icisb_child_session = icisb_card_session( $args, $args['show_month'] );
 $icisb_child_lines   = array_filter(
 	array(
-		'calendar' => array( __( 'Date', 'icisb-child' ), icisb_format_session_dates( $icisb_child_session ) ),
+		'calendar' => array( __( 'Date', 'icisb-child' ), icisb_child_session_dates( $icisb_child_session ) ),
 		'clock'    => array( __( 'Duration', 'icisb-child' ), $args['duration'] ),
 		'monitor'  => array( __( 'Mode', 'icisb-child' ), implode( ' / ', $icisb_child_modes ) ),
 		'pin'      => array( __( 'Venue', 'icisb-child' ), isset( $icisb_child_session['venue'] ) ? $icisb_child_session['venue'] : '' ),

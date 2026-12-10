@@ -263,7 +263,7 @@ html.icisb-scrolled body.ehf-header #masthead {
   flex: 1.4 1 18rem;
 }
 
-.icisb-detail {
+.icisb-footer .icisb-detail {
   margin-bottom: 0;
   color: var(--icisb-on-dark-muted);
   font-size: var(--icisb-text-caption);
@@ -298,6 +298,8 @@ html.icisb-scrolled body.ehf-header #masthead {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 1.5rem;
+    align-content: start;
+    align-items: start;
   }
 }
 
@@ -355,4 +357,169 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
 /* Links inside form labels stay underlined, so they do not rely on colour alone. */
 .icisb-field label a {
   text-decoration: underline;
+}
+
+/* Kit heading colour would otherwise win on dark bands and cards. */
+.icisb-on-dark .elementor-heading-title,
+.icisb-card--navy .elementor-heading-title,
+.icisb-card--teal .elementor-heading-title,
+.icisb-card--brown .elementor-heading-title {
+  color: var(--icisb-white);
+}
+
+/* Homepage sections (built in Elementor). A band is a full-width section with page gutters. */
+.icisb-band {
+  --container-default-padding-top: var(--icisb-space-section);
+  --container-default-padding-bottom: var(--icisb-space-section);
+  --container-default-padding-left: var(--icisb-space-gutter);
+  --container-default-padding-right: var(--icisb-space-gutter);
+}
+
+.icisb-band .e-child {
+  --container-default-padding-top: 0px;
+  --container-default-padding-bottom: 0px;
+  --container-default-padding-left: 0px;
+  --container-default-padding-right: 0px;
+}
+
+.icisb-band--parchment {
+  background: var(--icisb-parchment);
+}
+
+.icisb-band--navy {
+  background: var(--icisb-navy-deep);
+  color: var(--icisb-white);
+}
+
+.icisb-hero-band {
+  --container-default-padding-top: 0px;
+  --container-default-padding-bottom: 0px;
+  --container-default-padding-left: 0px;
+  --container-default-padding-right: 0px;
+}
+
+/* Rows that wrap into columns by themselves, so no breakpoint settings are needed. */
+.icisb-band .icisb-grid > .e-con,
+.icisb-band .icisb-grid > .elementor-element {
+  flex: 1 1 var(--icisb-grid-min, 18rem);
+  min-width: 0;
+}
+
+.icisb-band .icisb-grid--wide {
+  --icisb-grid-min: 24rem;
+}
+
+.icisb-band .icisb-grid--small {
+  --icisb-grid-min: 11rem;
+}
+
+.icisb-eyebrow .elementor-heading-title {
+  color: var(--icisb-gold-ink);
+  font-size: var(--icisb-text-fine);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.icisb-on-dark .icisb-eyebrow .elementor-heading-title {
+  color: var(--icisb-gold);
+}
+
+.icisb-lede {
+  max-width: 62ch;
+}
+
+/* Cards built from containers: a photo on top, a padded body below. */
+.e-con.icisb-card {
+  gap: 0;
+  overflow: hidden;
+}
+
+.icisb-band .e-con.icisb-card__body {
+  --container-default-padding-top: 1.5rem;
+  --container-default-padding-bottom: 1.5rem;
+  --container-default-padding-left: 1.5rem;
+  --container-default-padding-right: 1.5rem;
+  gap: 0.75rem;
+}
+
+.icisb-card .elementor-widget-image img {
+  display: block;
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.icisb-card--navy .elementor-icon-list-text,
+.icisb-card--teal .elementor-icon-list-text,
+.icisb-card--brown .elementor-icon-list-text {
+  color: var(--icisb-white);
+}
+
+.icisb-points .elementor-icon-list-icon {
+  color: var(--icisb-gold);
+}
+
+.icisb-points .elementor-icon-list-item {
+  align-items: flex-start;
+}
+
+.icisb-points .elementor-icon-list-icon {
+  padding-top: 0.2rem;
+}
+
+.icisb-note {
+  font-size: var(--icisb-text-fine);
+  opacity: 0.85;
+}
+
+.icisb-pill .elementor-heading-title {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--icisb-radius-pill);
+  background: var(--icisb-gold);
+  color: var(--icisb-navy-deep);
+  font-size: var(--icisb-text-fine);
+  font-weight: 600;
+}
+
+.icisb-sectors .elementor-icon-box-wrapper {
+  align-items: center;
+  text-align: center;
+}
+
+.icisb-sectors .elementor-icon-box-title {
+  font-size: var(--icisb-text-body);
+}
+
+.icisb-highlights .elementor-icon-list-icon {
+  color: var(--icisb-gold-ink);
+}
+
+.icisb-contact-card.e-con {
+  --container-default-padding-top: 1.5rem;
+  --container-default-padding-bottom: 1.5rem;
+  --container-default-padding-left: 1.5rem;
+  --container-default-padding-right: 1.5rem;
+}
+
+.icisb-home .elementor-widget-text-editor .icisb-detail {
+  margin: 0;
+}
+
+/* Footer menu items flow into the grid in order. */
+.icisb-footer ul.hfe-nav-menu > li {
+  grid-column: auto;
+  margin: 0;
+}
+
+/* A clearfix pseudo-element would take the first grid cell. */
+.icisb-footer ul.hfe-nav-menu::before,
+.icisb-footer ul.hfe-nav-menu::after {
+  display: none;
+}
+
+/* Gold on the teal card is too dim for small text. */
+.icisb-on-dark .icisb-card .icisb-eyebrow .elementor-heading-title {
+  color: var(--icisb-gold-light);
 }

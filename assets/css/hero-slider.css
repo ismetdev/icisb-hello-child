@@ -131,7 +131,7 @@
 	list-style: none;
 }
 
-.icisb-hero__dot {
+.icisb-hero .icisb-hero__dot {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -139,7 +139,9 @@
 	height: 2.75rem;
 	padding: 0;
 	border: 0;
+	border-radius: 0;
 	background: none;
+	box-shadow: none;
 	cursor: pointer;
 }
 
@@ -169,7 +171,7 @@
 	animation: icisb-hero-fill var(--icisb-hero-time) linear forwards;
 }
 
-.icisb-hero__pause {
+.icisb-hero .icisb-hero__pause {
 	display: flex;
 	align-items: center;
 	justify-content: center;

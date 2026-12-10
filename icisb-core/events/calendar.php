@@ -65,7 +65,7 @@ defined( 'ABSPATH' ) || exit;
 							<span class="icisb-badge icisb-badge--sample"><?php esc_html_e( 'Sample', 'icisb-child' ); ?></span>
 						<?php endif; ?>
 						<h3><a href="<?php echo esc_url( $icisb_child_event['url'] ); ?>"><?php echo esc_html( $icisb_child_event['title'] ); ?></a></h3>
-						<p class="icisb-caption"><?php echo esc_html( implode( ', ', array_filter( array( icisb_format_session_dates( $icisb_child_event ), $icisb_child_event['time'], $icisb_child_event['venue'] ) ) ) ); ?></p>
+						<p class="icisb-caption"><?php echo esc_html( implode( ', ', array_filter( array( icisb_child_session_dates( $icisb_child_event ), $icisb_child_event['time'], $icisb_child_event['venue'] ) ) ) ); ?></p>
 						<?php if ( ! empty( $icisb_child_event['register_url'] ) ) : ?>
 							<p><a href="<?php echo esc_url( $icisb_child_event['register_url'] ); ?>"><?php esc_html_e( 'Register', 'icisb-child' ); ?></a></p>
 						<?php endif; ?>
