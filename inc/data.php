@@ -382,3 +382,44 @@ function icisb_child_form_action_url() {
 
 	return is_string( $url ) ? $url : '';
 }
+
+/**
+ * Shape one person item.
+ *
+ * @param array $item Person from icisb_get_people().
+ * @return array
+ */
+function icisb_child_shape_person( array $item ) {
+	$item          = icisb_child_shape(
+		$item,
+		array(
+			'id'           => 0,
+			'name'         => '',
+			'position'     => '',
+			'group'        => array(),
+			'photo_id'     => 0,
+			'bio'          => '',
+			'linkedin_url' => '',
+			'order'        => 0,
+		)
+	);
+	$item['group'] = icisb_child_shape(
+		$item['group'],
+		array(
+			'slug' => '',
+			'name' => '',
+		)
+	);
+
+	return $item;
+}
+
+/**
+ * People, in the order the admin chose.
+ *
+ * @param array $args group (slug).
+ * @return array
+ */
+function icisb_child_people( array $args = array() ) {
+	return icisb_child_shape_list( icisb_child_call( 'icisb_get_people', array( $args ) ), 'icisb_child_shape_person' );
+}

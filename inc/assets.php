@@ -73,6 +73,10 @@ function icisb_child_enqueue_assets() {
 		icisb_child_enqueue_script( 'filters' );
 	}
 
+	if ( is_page_template( 'page-templates/legal.php' ) ) {
+		icisb_child_enqueue_script( 'print' );
+	}
+
 	if ( is_page_template( 'page-templates/register.php' ) ) {
 		icisb_child_enqueue_script( 'forms' );
 	}

@@ -262,9 +262,120 @@
   border-bottom: 1px solid rgba(0, 0, 0, 0.12);
 }
 
-.icisb-results h2 {
+.icisb-results h2,
+.icisb-results h3 {
   margin: 0 0 0.25rem;
   font-size: var(--icisb-text-tagline);
+}
+
+.icisb-results-group > h2 {
+  margin-top: 2rem;
+}
+
+.icisb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* People */
+.icisb-people__group {
+  padding-block: 1.5rem;
+}
+
+.icisb-people__group > h2 {
+  margin-top: 0;
+}
+
+.icisb-people__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.icisb-person__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.icisb-person h3 {
+  margin: 0;
+}
+
+.icisb-person__position {
+  margin: 0.25rem 0 0.5rem;
+  color: var(--icisb-muted);
+  font-weight: 600;
+}
+
+/* Legal pages */
+.icisb-legal__wrap {
+  max-width: 52rem;
+  padding-block: 2rem;
+}
+
+.icisb-legal__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  align-items: center;
+  color: var(--icisb-muted);
+}
+
+.icisb-legal__toc {
+  margin-block: 1.5rem;
+  padding: 1rem 1.5rem;
+  border-left: 4px solid var(--icisb-gold);
+  background: var(--icisb-parchment);
+}
+
+.icisb-legal__toc h2 {
+  margin: 0 0 0.5rem;
+  font-size: var(--icisb-text-tagline);
+}
+
+.icisb-legal__toc ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.icisb-legal__toc a {
+  display: inline-block;
+  min-height: 24px;
+  padding-block: 0.25rem;
+}
+
+.icisb-legal .icisb-prose h2 {
+  scroll-margin-top: 7rem;
+}
+
+@media print {
+  .icisb-legal__toc,
+  .icisb-legal__print,
+  .icisb-breadcrumbs,
+  .icisb-legal ~ footer,
+  header.hfe-header,
+  .hfe-header,
+  .elementor-location-footer,
+  footer,
+  .hfe-footer {
+    display: none !important;
+  }
+
+  .icisb-legal__wrap,
+  .icisb-legal .icisb-page-header .icisb-wrap {
+    max-width: none;
+  }
+
+  .icisb-legal .icisb-prose a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+  }
 }
 
 /* Calendar */
