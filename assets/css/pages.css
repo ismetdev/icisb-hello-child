@@ -200,8 +200,16 @@
 }
 
 .icisb-post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
   color: var(--icisb-muted);
   font-size: var(--icisb-text-caption);
+}
+
+.icisb-post-meta .post-categories {
+  margin: 0;
 }
 
 .icisb-prose .post-categories {
@@ -376,4 +384,58 @@
 /* Filters while the list reloads. */
 [aria-busy="true"] {
   opacity: 0.6;
+}
+
+/* Single post footer: tags and previous / next links */
+.icisb-post__footer {
+  margin-top: 2rem;
+}
+
+.icisb-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.icisb-tags a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 1rem;
+  border: 1px solid var(--icisb-navy);
+  border-radius: var(--icisb-radius-pill);
+  font-size: var(--icisb-text-caption);
+  text-decoration: none;
+}
+
+.icisb-post__footer .nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.icisb-post__footer .nav-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.icisb-event-facts .icisb-btn {
+  margin-top: 0.5rem;
+}
+
+.icisb-post .icisb-elementor {
+  margin-top: 1.5rem;
+}
+
+/* Card titles are links, but the whole card reads as one block, so no underline until hover. */
+.icisb-news__title a,
+.icisb-service__title a {
+  text-decoration: none;
+}
+
+.icisb-news__title a:hover,
+.icisb-service__title a:hover {
+  text-decoration: underline;
 }

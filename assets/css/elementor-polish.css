@@ -124,8 +124,16 @@ html.icisb-scrolled body.ehf-header #masthead {
   --container-default-padding-bottom: 0px;
 }
 
+/* The footer has its own vertical space. */
+.icisb-footer {
+  --container-default-padding-top: 4rem;
+  --container-default-padding-bottom: 2rem;
+}
+
 /* Nested containers keep the gutter of their parent only. */
 .icisb-footer .e-child {
+  --container-default-padding-top: 0px;
+  --container-default-padding-bottom: 0px;
   --container-default-padding-left: 0px;
   --container-default-padding-right: 0px;
 }

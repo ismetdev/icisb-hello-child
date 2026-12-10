@@ -229,16 +229,17 @@ function icisb_child_shape_event( array $item ) {
 	return icisb_child_shape(
 		$item,
 		array(
-			'post_id'    => 0,
-			'title'      => '',
-			'url'        => '',
-			'start'      => '',
-			'end'        => '',
-			'time'       => '',
-			'venue'      => '',
-			'mode'       => '',
-			'categories' => array(),
-			'is_sample'  => false,
+			'post_id'      => 0,
+			'title'        => '',
+			'url'          => '',
+			'start'        => '',
+			'end'          => '',
+			'time'         => '',
+			'venue'        => '',
+			'mode'         => '',
+			'categories'   => array(),
+			'is_sample'    => false,
+			'register_url' => '',
 		)
 	);
 }
