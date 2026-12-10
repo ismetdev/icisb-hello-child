@@ -414,3 +414,33 @@
   outline: 2px solid var(--icisb-focus);
   outline-offset: 2px;
 }
+
+/* Cookie notice */
+.icisb-cookie {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 9998;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem var(--icisb-space-gutter);
+  background: var(--icisb-navy-deep);
+  color: var(--icisb-white);
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.icisb-cookie[hidden] {
+  display: none;
+}
+
+.icisb-cookie__text {
+  max-width: 60rem;
+  margin: 0;
+}
+
+.icisb-cookie .icisb-cookie__text a {
+  color: var(--icisb-gold-light);
+  text-decoration: underline;
+}

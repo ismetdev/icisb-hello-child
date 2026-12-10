@@ -81,6 +81,10 @@ function icisb_child_enqueue_assets() {
 		icisb_child_enqueue_script( 'forms' );
 	}
 
+	if ( icisb_child_option( 'cookie_enabled' ) ) {
+		icisb_child_enqueue_script( 'cookie-notice' );
+	}
+
 	icisb_child_enqueue_style( 'motion', array( 'icisb-child-components' ) );
 	icisb_child_enqueue_script( 'motion' );
 	icisb_child_enqueue_script( 'header' );
