@@ -163,7 +163,7 @@
 }
 
 :where(.icisb-on-dark a:not([class])) {
-  color: var(--icisb-gold-light);
+  color: var(--icisb-white);
 }
 
 .icisb-on-dark .icisb-eyebrow {

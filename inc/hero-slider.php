@@ -404,6 +404,35 @@ function icisb_child_hero_enqueue() {
 }
 
 /**
+ * Static hero for a site with no slides yet: the company name as the page heading,
+ * one sentence and one button. Editors also see a small notice.
+ *
+ * @return string HTML.
+ */
+function icisb_child_hero_empty() {
+	$tagline = trim( get_bloginfo( 'description' ) );
+	$heading = is_front_page() ? 'h1' : 'h2';
+	$notice  = current_user_can( 'edit_theme_options' )
+		? '<p class="icisb-hero-notice">' . esc_html__( 'The hero slider has no slides yet. Add them in Appearance > Hero Slider.', 'icisb-child' ) . '</p>'
+		: '';
+
+	if ( '' === $tagline ) {
+		$tagline = __( 'Consultancy, training and innovation services from the IIUM community.', 'icisb-child' );
+	}
+
+	return sprintf(
+		'<section class="icisb-hero-empty icisb-on-dark" aria-label="%1$s"><div class="icisb-hero-empty__inner"><%2$s class="icisb-hero-empty__title">%3$s</%2$s><p class="icisb-hero-empty__text">%4$s</p><p><a class="icisb-btn icisb-btn--gold" href="%5$s">%6$s</a></p>%7$s</div></section>',
+		esc_attr__( 'Welcome', 'icisb-child' ),
+		$heading,
+		esc_html( get_bloginfo( 'name' ) ),
+		esc_html( $tagline ),
+		esc_url( home_url( '/contact/' ) ),
+		esc_html__( 'Contact Us', 'icisb-child' ),
+		$notice
+	);
+}
+
+/**
  * Shortcode [icisb_hero_slider].
  *
  * @return string HTML.
@@ -421,9 +450,7 @@ function icisb_child_hero_shortcode() {
 	}
 
 	if ( ! $slides ) {
-		return current_user_can( 'edit_theme_options' )
-			? '<p class="icisb-hero-empty">' . esc_html__( 'The hero slider has no slides yet. Add them in Appearance > Hero Slider.', 'icisb-child' ) . '</p>'
-			: '';
+		return icisb_child_hero_empty();
 	}
 
 	icisb_child_hero_enqueue();

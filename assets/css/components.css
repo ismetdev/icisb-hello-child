@@ -16,7 +16,7 @@
   border: 1px solid transparent;
   border-radius: var(--icisb-radius-pill);
   font-family: var(--icisb-font);
-  font-size: var(--icisb-text-body);
+  font-size: 17px;
   font-weight: 400;
   line-height: 1.2;
   text-align: center;
@@ -34,36 +34,51 @@
   font-size: var(--icisb-text-caption);
 }
 
-:root .icisb-btn--gold {
-  background: var(--icisb-gold);
-  color: var(--icisb-navy);
+:root .icisb-btn--gold,
+:root .icisb-btn--navy {
+  background: var(--icisb-accent);
+  color: var(--icisb-white);
   font-weight: 600;
 }
 
-:root .icisb-btn--gold:hover {
-  background: var(--icisb-gold-hover);
-  color: var(--icisb-navy);
-}
-
-:root .icisb-btn--navy {
-  background: var(--icisb-navy);
-  color: var(--icisb-white);
-}
-
+:root .icisb-btn--gold:hover,
 :root .icisb-btn--navy:hover {
-  background: var(--icisb-card-navy);
+  background: var(--icisb-accent-hover);
   color: var(--icisb-white);
 }
 
 :root .icisb-btn--outline {
-  border-color: var(--icisb-navy);
+  border-color: var(--icisb-accent);
   background: transparent;
-  color: var(--icisb-navy);
+  color: var(--icisb-accent);
 }
 
 :root .icisb-btn--outline:hover {
-  background: rgba(11, 37, 69, 0.06);
-  color: var(--icisb-navy);
+  background: rgb(10 76 154 / 8%);
+  color: var(--icisb-accent-hover);
+}
+
+/* On a dark band the primary button turns white, so it never sits blue on navy. */
+:root .icisb-on-dark .icisb-btn--gold,
+:root .icisb-on-dark .icisb-btn--navy {
+  background: var(--icisb-white);
+  color: var(--icisb-navy-deep);
+}
+
+:root .icisb-on-dark .icisb-btn--gold:hover,
+:root .icisb-on-dark .icisb-btn--navy:hover {
+  background: rgb(255 255 255 / 86%);
+  color: var(--icisb-navy-deep);
+}
+
+:root .icisb-on-dark .icisb-btn--outline {
+  border-color: rgb(255 255 255 / 70%);
+  color: var(--icisb-white);
+}
+
+:root .icisb-on-dark .icisb-btn--outline:hover {
+  background: rgb(255 255 255 / 12%);
+  color: var(--icisb-white);
 }
 
 /* For dark backgrounds only. */
@@ -138,16 +153,11 @@
   color: var(--icisb-white);
 }
 
-.icisb-card--navy {
-  background: var(--icisb-card-navy);
-}
-
-.icisb-card--teal {
-  background: var(--icisb-card-teal);
-}
-
+/* One calm surface on the dark band. The three names stay for older pages. */
+.icisb-card--navy,
+.icisb-card--teal,
 .icisb-card--brown {
-  background: var(--icisb-card-brown);
+  background: rgb(255 255 255 / 6%);
 }
 
 /* Badges */
@@ -166,7 +176,7 @@
 }
 
 .icisb-badge--hrd {
-  background: color-mix(in srgb, var(--icisb-gold) 18%, var(--icisb-white));
+  background: rgb(10 76 154 / 10%);
 }
 
 .icisb-badge--hrd::before {
@@ -174,7 +184,7 @@
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 50%;
-  background: var(--icisb-gold);
+  background: var(--icisb-accent);
 }
 
 .icisb-badge--sample {
@@ -272,9 +282,9 @@
 
 .icisb-field--checkbox input {
   flex-shrink: 0;
-  width: 1.25rem;
-  height: 1.25rem;
-  accent-color: var(--icisb-navy);
+  width: 1.5rem;
+  height: 1.5rem;
+  accent-color: var(--icisb-accent);
 }
 
 .icisb-field__help {
@@ -354,7 +364,7 @@
   flex-shrink: 0;
   width: 1rem;
   height: 1rem;
-  color: var(--icisb-gold-ink);
+  color: var(--icisb-accent);
 }
 
 .icisb-programme .icisb-card__actions .icisb-btn {
@@ -441,6 +451,6 @@
 }
 
 .icisb-cookie .icisb-cookie__text a {
-  color: var(--icisb-gold-light);
+  color: var(--icisb-white);
   text-decoration: underline;
 }

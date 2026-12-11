@@ -567,3 +567,79 @@
 .icisb-service__title a:hover {
   text-decoration: underline;
 }
+
+/* Version 2.1 */
+
+/* Empty state: programmes. */
+.icisb-empty {
+  max-width: 40rem;
+  margin: 1rem 0;
+  padding: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: var(--icisb-radius-card);
+  background: var(--icisb-parchment);
+}
+
+.icisb-empty p {
+  margin: 0 0 1rem;
+}
+
+.icisb-empty p:last-child {
+  margin-bottom: 0;
+}
+
+.icisb-page > .icisb-empty {
+  margin-inline: var(--icisb-space-gutter);
+}
+
+@media (min-width: 1200px) {
+  .icisb-page > .icisb-empty {
+    margin-inline: max(var(--icisb-space-gutter), calc((100% - var(--icisb-width-wrap)) / 2 + var(--icisb-space-gutter)));
+  }
+}
+
+/* News cards: image on top with a neutral placeholder. View All is centred. */
+.icisb-news__image {
+  aspect-ratio: 16 / 9;
+}
+
+.icisb-news__image--empty {
+  background: linear-gradient(135deg, rgb(10 76 154 / 14%), rgb(10 76 154 / 4%));
+}
+
+.icisb-news-list__more,
+.icisb-programme-list__more {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* Contact page: the form sits in a centred card, not in the left corner. */
+.icisb-form-page.icisb-wrap > *,
+.icisb-page .icisb-prose.icisb-wrap > .icisb-form {
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+.icisb-form-page.icisb-wrap {
+  max-width: calc(40rem + 2 * var(--icisb-space-gutter));
+}
+
+/* Single post: reading width for header and text, rounded images. */
+.icisb-post .icisb-wrap {
+  max-width: calc(68ch + 2 * var(--icisb-space-gutter));
+}
+
+.icisb-post .icisb-prose.icisb-wrap > *,
+.icisb-post .icisb-page-header__lead {
+  max-width: none;
+}
+
+.icisb-post .icisb-elementor {
+  max-width: calc(68ch + 2 * var(--icisb-space-gutter));
+  margin-inline: auto;
+  padding-inline: var(--icisb-space-gutter);
+}
+
+.icisb-post img {
+  border-radius: var(--icisb-radius-card);
+}

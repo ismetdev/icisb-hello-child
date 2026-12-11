@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ICISB_CHILD_VERSION', '2.0.0' );
+define( 'ICISB_CHILD_VERSION', '2.1.0' );
 define( 'ICISB_CHILD_DIR', get_stylesheet_directory() );
 define( 'ICISB_CHILD_URI', get_stylesheet_directory_uri() );
 

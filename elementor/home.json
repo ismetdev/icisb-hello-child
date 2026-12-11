@@ -83,8 +83,8 @@
                                     "elType": "widget",
                                     "settings": {
                                         "image": {
-                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/home-about.webp",
-                                            "id": 584
+                                            "url": "",
+                                            "id": ""
                                         },
                                         "image_size": "large",
                                         "_css_classes": "icisb-rounded"
@@ -278,8 +278,8 @@
                                     "elType": "widget",
                                     "settings": {
                                         "image": {
-                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/service-consultancy.webp",
-                                            "id": 775
+                                            "url": "",
+                                            "id": ""
                                         },
                                         "image_size": "large"
                                     },
@@ -435,8 +435,8 @@
                                     "elType": "widget",
                                     "settings": {
                                         "image": {
-                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/service-academic.webp",
-                                            "id": 776
+                                            "url": "",
+                                            "id": ""
                                         },
                                         "image_size": "large"
                                     },
@@ -629,8 +629,8 @@
                                     "elType": "widget",
                                     "settings": {
                                         "image": {
-                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/service-innovation.webp",
-                                            "id": 777
+                                            "url": "",
+                                            "id": ""
                                         },
                                         "image_size": "large"
                                     },
@@ -691,7 +691,7 @@
                                                 "icon_list": [
                                                     {
                                                         "_id": "421d16b",
-                                                        "text": "University\u2013Industry Collaboration",
+                                                        "text": "University–Industry Collaboration",
                                                         "selected_icon": {
                                                             "value": "fas fa-check",
                                                             "library": "fa-solid"
@@ -812,7 +812,7 @@
                     "id": "e307eb9",
                     "elType": "widget",
                     "settings": {
-                        "editor": "<p>Discover industry-relevant training programmes designed to strengthen professional competencies and prepare your workforce for tomorrow\u2019s challenges.</p>",
+                        "editor": "<p>Discover industry-relevant training programmes designed to strengthen professional competencies and prepare your workforce for tomorrow’s challenges.</p>",
                         "_css_classes": "icisb-lede"
                     },
                     "elements": [],
@@ -1020,8 +1020,8 @@
                                     "elType": "widget",
                                     "settings": {
                                         "image": {
-                                            "url": "http://ici-local.local/wp-content/uploads/2026/12/home-corporate.webp",
-                                            "id": 583
+                                            "url": "",
+                                            "id": ""
                                         },
                                         "image_size": "large"
                                     },

@@ -7,6 +7,8 @@
       "palette": [
         { "slug": "navy", "name": "Navy", "color": "#0B2545" },
         { "slug": "navy-deep", "name": "Navy deep", "color": "#08182F" },
+        { "slug": "accent", "name": "Accent", "color": "#0A4C9A" },
+        { "slug": "accent-hover", "name": "Accent hover", "color": "#083B78" },
         { "slug": "gold", "name": "Gold", "color": "#C9A227" },
         { "slug": "gold-hover", "name": "Gold hover", "color": "#D8B23A" },
         { "slug": "gold-light", "name": "Gold light", "color": "#E3C25A" },
@@ -36,7 +38,7 @@
       "fontSizes": [
         { "slug": "fine", "name": "Fine", "size": "clamp(0.75rem, 0.05vw + 0.74rem, 0.8125rem)" },
         { "slug": "caption", "name": "Caption", "size": "clamp(0.875rem, 0.05vw + 0.865rem, 0.9375rem)" },
-        { "slug": "body", "name": "Body", "size": "clamp(1rem, 0.15vw + 0.97rem, 1.0625rem)" },
+        { "slug": "body", "name": "Body", "size": "clamp(1.0625rem, 0.95rem + 0.25vw, 1.1875rem)" },
         { "slug": "tagline", "name": "Tagline", "size": "clamp(1.1875rem, 0.3vw + 1.12rem, 1.3125rem)" },
         { "slug": "lead", "name": "Lead", "size": "clamp(1.1875rem, 1vw + 0.9rem, 1.75rem)" },
         { "slug": "section", "name": "Section", "size": "clamp(1.5rem, 1.6vw + 1rem, 2.125rem)" },
