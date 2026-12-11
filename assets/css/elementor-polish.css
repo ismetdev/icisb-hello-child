@@ -10,7 +10,70 @@
  * icisb-card, icisb-card--lift, icisb-on-dark: see components.css
  */
 
-/* Buttons: shape and colours come from Elementor Site Settings. */
+/*
+ * Elementor default kit. A fresh kit sets Roboto, light blue headings, green
+ * buttons and grey text. These rules point the kit variables at the theme tokens,
+ * so one typeface and one accent colour reach every widget. Any kit is matched, so
+ * no kit ID is stored here. A value set on a widget in Elementor still wins.
+ */
+body[class*="elementor-kit-"] {
+  --e-global-color-primary: var(--icisb-ink);
+  --e-global-color-secondary: var(--icisb-navy);
+  --e-global-color-text: var(--icisb-ink);
+  --e-global-color-accent: var(--icisb-accent);
+  --e-global-typography-primary-font-family: var(--icisb-font);
+  --e-global-typography-secondary-font-family: var(--icisb-font);
+  --e-global-typography-text-font-family: var(--icisb-font);
+  --e-global-typography-accent-font-family: var(--icisb-font);
+}
+
+body[class*="elementor-kit-"] .elementor-heading-title {
+  font-family: inherit;
+  color: var(--icisb-ink);
+}
+
+/* Text on dark bands and cards. */
+body[class*="elementor-kit-"] .icisb-on-dark .elementor-heading-title,
+body[class*="elementor-kit-"] .icisb-on-dark .elementor-icon-box-title {
+  color: var(--icisb-white);
+}
+
+body[class*="elementor-kit-"] .icisb-on-dark .elementor-widget-text-editor,
+body[class*="elementor-kit-"] .icisb-on-dark .elementor-icon-box-description,
+body[class*="elementor-kit-"] .icisb-on-dark .elementor-icon-list-text {
+  color: rgb(255 255 255 / 78%);
+}
+
+/* Buttons: one pill shape and one accent. White on a dark band. */
+body[class*="elementor-kit-"] .elementor-button {
+  min-height: 44px;
+  padding: 0.75rem 1.375rem;
+  border-radius: var(--icisb-radius-pill);
+  background-color: var(--icisb-accent);
+  color: var(--icisb-white);
+  font-family: var(--icisb-font);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+body[class*="elementor-kit-"] .elementor-button:hover,
+body[class*="elementor-kit-"] .elementor-button:focus {
+  background-color: var(--icisb-accent-hover);
+  color: var(--icisb-white);
+}
+
+body[class*="elementor-kit-"] .icisb-on-dark .elementor-button {
+  background-color: var(--icisb-white);
+  color: var(--icisb-navy-deep);
+}
+
+body[class*="elementor-kit-"] .icisb-on-dark .elementor-button:hover,
+body[class*="elementor-kit-"] .icisb-on-dark .elementor-button:focus {
+  background-color: rgb(255 255 255 / 86%);
+  color: var(--icisb-navy-deep);
+}
+
 :root .elementor-button {
   min-height: 44px;
   font-family: var(--icisb-font);
@@ -179,11 +242,11 @@ html.icisb-scrolled body.ehf-header #masthead {
 
 .icisb-mainbar .hfe-nav-menu a.hfe-menu-item:hover,
 .icisb-mainbar .hfe-nav-menu .current-menu-item > a.hfe-menu-item {
-  color: var(--icisb-navy);
+  color: var(--icisb-accent);
 }
 
 .icisb-mainbar .hfe-nav-menu .current-menu-item > a.hfe-menu-item {
-  box-shadow: inset 0 -2px 0 var(--icisb-gold);
+  box-shadow: inset 0 -2px 0 var(--icisb-accent);
 }
 
 .hfe-nav-menu a:focus-visible,
@@ -316,8 +379,10 @@ html.icisb-scrolled body.ehf-header #masthead {
 }
 
 /* A kit link colour would otherwise win on the dark background. */
-body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
-  color: var(--icisb-gold-light);
+body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item):not(.icisb-btn) {
+  color: var(--icisb-white);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .icisb-socials {
@@ -368,10 +433,10 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
 }
 
 /* Kit heading colour would otherwise win on dark bands and cards. */
-.icisb-on-dark .elementor-heading-title,
-.icisb-card--navy .elementor-heading-title,
-.icisb-card--teal .elementor-heading-title,
-.icisb-card--brown .elementor-heading-title {
+body[class*="elementor-kit-"] .icisb-on-dark .elementor-heading-title,
+body[class*="elementor-kit-"] .icisb-card--navy .elementor-heading-title,
+body[class*="elementor-kit-"] .icisb-card--teal .elementor-heading-title,
+body[class*="elementor-kit-"] .icisb-card--brown .elementor-heading-title {
   color: var(--icisb-white);
 }
 
@@ -421,7 +486,7 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
   --icisb-grid-min: 11rem;
 }
 
-.icisb-eyebrow .elementor-heading-title {
+body .icisb-eyebrow .elementor-heading-title {
   color: var(--icisb-gold-ink);
   font-size: var(--icisb-text-fine);
   font-weight: 600;
@@ -465,7 +530,7 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
 }
 
 .icisb-points .elementor-icon-list-icon {
-  color: var(--icisb-gold);
+  color: var(--icisb-white);
 }
 
 .icisb-points .elementor-icon-list-item {
@@ -485,8 +550,8 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
   display: inline-block;
   padding: 0.25rem 0.75rem;
   border-radius: var(--icisb-radius-pill);
-  background: var(--icisb-gold);
-  color: var(--icisb-navy-deep);
+  background: rgb(255 255 255 / 14%);
+  color: var(--icisb-white);
   font-size: var(--icisb-text-fine);
   font-weight: 600;
 }
@@ -501,7 +566,7 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
 }
 
 .icisb-highlights .elementor-icon-list-icon {
-  color: var(--icisb-gold-ink);
+  color: var(--icisb-accent);
 }
 
 .icisb-contact-card.e-con {
@@ -530,4 +595,88 @@ body .icisb-on-dark a:not(.elementor-button):not(.hfe-menu-item) {
 /* Gold on the teal card is too dim for small text. */
 .icisb-on-dark .icisb-card .icisb-eyebrow .elementor-heading-title {
   color: var(--icisb-gold-light);
+}
+
+/* Version 2.1 layout fixes */
+
+/* Pillar cards: equal height, the button always at the bottom. */
+.e-con.icisb-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.e-con.icisb-card__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+}
+
+.icisb-card__body .elementor-widget-button {
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+/* One surface for the three pillar cards on the dark band. */
+.icisb-band--navy .e-con.icisb-card,
+.icisb-on-dark .e-con.icisb-card {
+  border: 1px solid rgb(255 255 255 / 10%);
+  background: rgb(255 255 255 / 6%);
+}
+
+/* A single card beside a taller block does not stretch into blank space. */
+.icisb-grid--wide > .e-con.icisb-card {
+  align-self: start;
+}
+
+/* A band whose list has nothing to show is not printed. */
+.icisb-band:has(.icisb-empty--featured) {
+  display: none;
+}
+
+/* Static hero for a site with no slides yet. */
+.icisb-hero-empty {
+  display: flex;
+  align-items: center;
+  min-height: clamp(420px, 60vh, 640px);
+  padding: 4rem 0;
+  background: linear-gradient(135deg, var(--icisb-navy-deep), var(--icisb-navy));
+  color: var(--icisb-white);
+}
+
+.icisb-hero-empty__inner {
+  width: 100%;
+  max-width: var(--icisb-width-wrap);
+  margin-inline: auto;
+  padding-inline: var(--icisb-space-gutter);
+}
+
+.icisb-hero-empty__title {
+  max-width: 22ch;
+  margin: 0;
+  color: var(--icisb-white);
+  font-size: var(--icisb-text-hero);
+  line-height: 1.1;
+}
+
+.icisb-hero-empty__text {
+  max-width: 40rem;
+  margin: 1rem 0 1.5rem;
+  color: rgb(255 255 255 / 78%);
+  font-size: var(--icisb-text-lead);
+}
+
+.icisb-hero-empty .icisb-btn {
+  margin: 0;
+}
+
+/* Editors only: a small placeholder, not part of the design. */
+.icisb-hero-notice {
+  display: inline-block;
+  max-width: 40rem;
+  margin: 1.5rem 0 0;
+  padding: 0.5rem 0.875rem;
+  border: 1px dashed rgb(255 255 255 / 55%);
+  border-radius: var(--icisb-radius-small);
+  color: rgb(255 255 255 / 85%);
+  font-size: var(--icisb-text-caption);
 }

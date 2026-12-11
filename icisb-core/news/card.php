@@ -16,6 +16,8 @@ $icisb_child_event = $args['event'];
 	<?php
 	if ( $args['image_id'] ) {
 		echo wp_get_attachment_image( $args['image_id'], 'medium_large', false, array( 'class' => 'icisb-news__image' ) );
+	} else {
+		echo '<span class="icisb-news__image icisb-news__image--empty" aria-hidden="true"></span>';
 	}
 	?>
 	<div class="icisb-card__body">
@@ -32,7 +34,7 @@ $icisb_child_event = $args['event'];
 		<h3 class="icisb-news__title">
 			<a href="<?php echo esc_url( get_permalink( $icisb_child_post ) ); ?>"><?php echo esc_html( get_the_title( $icisb_child_post ) ); ?></a>
 		</h3>
-		<p class="icisb-caption"><?php echo esc_html( wp_trim_words( get_the_excerpt( $icisb_child_post ), 18 ) ); ?></p>
+		<p class="icisb-caption"><?php echo esc_html( wp_trim_words( trim( preg_replace( '/\s+/u', ' ', wp_strip_all_tags( get_the_excerpt( $icisb_child_post ) ) ) ), 18 ) ); ?></p>
 		<p class="icisb-fine icisb-muted">
 			<time datetime="<?php echo esc_attr( get_the_date( 'c', $icisb_child_post ) ); ?>"><?php echo esc_html( get_the_date( '', $icisb_child_post ) ); ?></time>
 		</p>

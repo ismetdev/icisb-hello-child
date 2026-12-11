@@ -3,7 +3,7 @@
  *
  * 1. Adds .icisb-scrolled to the page after it scrolls, so the header can blur.
  * 2. Fades and raises elements with .icisb-reveal as they scroll into view,
- *    about 80ms apart when several appear together.
+ *    about 30ms apart (60ms at most) when several appear together.
  *
  * Only opacity and transform move, so nothing shifts the layout. Nothing is
  * hidden without this script, and reduced motion skips the reveal entirely.
@@ -55,13 +55,13 @@
 
       var item = entry.target;
 
-      item.style.transitionDelay = Math.min(step * 80, 400) + 'ms';
+      item.style.transitionDelay = Math.min(step * 30, 60) + 'ms';
       item.addEventListener('transitionend', finish);
       item.classList.add('is-in');
       observer.unobserve(item);
       step += 1;
     });
-  }, { rootMargin: '0px 0px -8% 0px' });
+  }, { rootMargin: '0px 0px -5% 0px' });
 
   // Older section blocks get the class here when they start below the first screen.
   document.querySelectorAll('.icisb-section > .icisb-wrap').forEach(function (block) {

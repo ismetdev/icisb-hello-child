@@ -59,3 +59,30 @@ function icisb_child_session_dates( $session ) {
 	/* translators: 1: start date, 2: end date. */
 	return sprintf( __( '%1$s – %2$s', 'icisb-child' ), $start, mysql2date( 'j M Y', $session['end'] ) );
 }
+
+/**
+ * Empty state for the programme list. The plugin prints nothing when there are no
+ * programmes and no filter is chosen. A visitor gets a short message and a button.
+ * A list marked featured (the homepage band) is hidden by the stylesheet instead.
+ *
+ * @param string $output Shortcode output.
+ * @param string $tag    Shortcode name.
+ * @param array  $attr   Shortcode attributes.
+ * @return string HTML.
+ */
+function icisb_child_programmes_empty( $output, $tag, $attr ) {
+	if ( 'icisb_programmes' !== $tag || '' !== trim( (string) $output ) ) {
+		return $output;
+	}
+
+	$featured = is_array( $attr ) && ! empty( $attr['featured'] );
+
+	return sprintf(
+		'<div class="icisb-empty icisb-empty--programmes%1$s"><p>%2$s</p><p><a class="icisb-btn icisb-btn--gold" href="%3$s">%4$s</a></p></div>',
+		$featured ? ' icisb-empty--featured' : '',
+		esc_html__( 'New programmes are being scheduled. Contact us to hear when the next sessions open.', 'icisb-child' ),
+		esc_url( home_url( '/contact/' ) ),
+		esc_html__( 'Contact Us', 'icisb-child' )
+	);
+}
+add_filter( 'do_shortcode_tag', 'icisb_child_programmes_empty', 10, 3 );

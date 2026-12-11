@@ -129,5 +129,6 @@
 }
 
 body .icisb-svc .icisb-svc__closing.icisb-on-dark a.icisb-btn--gold {
+  background: var(--icisb-white);
   color: var(--icisb-navy-deep);
 }

@@ -100,3 +100,6 @@ function icisb_child_enqueue_assets() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'icisb_child_enqueue_assets' );
+
+// One typeface site-wide: Elementor must not load Google Fonts for its default kit.
+add_filter( 'elementor/frontend/print_google_fonts', '__return_false' ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound

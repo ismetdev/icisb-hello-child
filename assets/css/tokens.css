@@ -18,6 +18,8 @@
 :root {
   --icisb-navy: var(--wp--preset--color--navy);
   --icisb-navy-deep: var(--wp--preset--color--navy-deep);
+  --icisb-accent: var(--wp--preset--color--accent);
+  --icisb-accent-hover: var(--wp--preset--color--accent-hover);
   --icisb-gold: var(--wp--preset--color--gold);
   --icisb-gold-hover: var(--wp--preset--color--gold-hover);
   --icisb-gold-light: var(--wp--preset--color--gold-light);
